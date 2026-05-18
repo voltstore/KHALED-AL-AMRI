@@ -1,0 +1,2112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <meta name="description" content="دروس خصوصية في الرياضيات واللغة الإنجليزية - أ. خالد العمري | معلم معتمد بخبرة 12 سنة، +500 طالب تخرّج بنجاح." data-i18n-attr="content" data-i18n="meta_description" />
+  <meta name="keywords" content="معلم خصوصي، رياضيات، إنجليزي، دروس أونلاين، tutor, math, english" />
+  <meta name="author" content="Khalid Al-Omari" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="أ. خالد العمري - دروس خصوصية في الرياضيات والإنجليزية" />
+  <meta property="og:description" content="نتائج حقيقية في الرياضيات والإنجليزية - معلم معتمد بخبرة 12 سنة" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=1200" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="أ. خالد العمري - دروس خصوصية" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231e3a8a'/%3E%3Ctext x='50' y='68' font-size='58' font-family='serif' font-weight='700' text-anchor='middle' fill='%23f5b962'%3EK%3C/text%3E%3C/svg%3E" />
+
+  <title data-i18n="page_title">أ. خالد العمري | دروس خصوصية في الرياضيات والإنجليزية</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Khalid Al-Omari Tutoring",
+    "description": "Private tutoring for Mathematics and English",
+    "image": "https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=1200",
+    "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "187" }
+  }
+  </script>
+
+  <style>
+    /* ============================================
+       1. RESET & BASE
+       ============================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { min-height: 100vh; line-height: 1.7; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow-x: hidden; }
+    img, picture, svg { max-width: 100%; display: block; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+    a { color: inherit; text-decoration: none; }
+    ul, ol { list-style: none; }
+    :focus-visible { outline: 2px solid var(--primary-500); outline-offset: 3px; border-radius: 4px; }
+
+    /* ============================================
+       2. CSS VARIABLES (Design Tokens)
+       ============================================ */
+    :root {
+      /* Primary - Academic Navy */
+      --primary-50:  #eff6ff;
+      --primary-100: #dbeafe;
+      --primary-200: #bfdbfe;
+      --primary-300: #93c5fd;
+      --primary-400: #60a5fa;
+      --primary-500: #3b82f6;
+      --primary-600: #2563eb;
+      --primary-700: #1d4ed8;
+      --primary-800: #1e40af;
+      --primary-900: #1e3a8a;
+      --primary-950: #172554;
+
+      /* Accent - Warm Gold */
+      --accent-300: #f9d59a;
+      --accent-400: #f5b962;
+      --accent-500: #d4a574;
+      --accent-600: #b8864d;
+      --accent-700: #8b6332;
+
+      /* Neutrals */
+      --gray-50:  #fafafa;
+      --gray-100: #f5f5f5;
+      --gray-200: #e5e7eb;
+      --gray-300: #d1d5db;
+      --gray-400: #9ca3af;
+      --gray-500: #6b7280;
+      --gray-600: #4b5563;
+      --gray-700: #374151;
+      --gray-800: #1f2937;
+      --gray-900: #111827;
+      --gray-950: #030712;
+
+      /* Semantic */
+      --success: #10b981;
+      --warning: #f59e0b;
+      --danger:  #ef4444;
+
+      /* Surface */
+      --bg-body: #fcfcfd;
+      --bg-surface: #ffffff;
+      --bg-subtle: var(--gray-50);
+      --bg-muted: var(--gray-100);
+      --text-primary: var(--gray-900);
+      --text-secondary: var(--gray-600);
+      --text-tertiary: var(--gray-500);
+      --border: var(--gray-200);
+      --border-strong: var(--gray-300);
+
+      /* Shadows */
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.07), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.05);
+      --shadow-xl: 0 20px 25px -5px rgba(15, 23, 42, 0.10), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
+      --shadow-2xl: 0 30px 60px -15px rgba(15, 23, 42, 0.18);
+      --shadow-ring: 0 0 0 1px rgba(15, 23, 42, 0.05);
+
+      /* Radii */
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --radius-full: 9999px;
+
+      /* Spacing */
+      --space-1: 4px;  --space-2: 8px;  --space-3: 12px;
+      --space-4: 16px; --space-6: 24px; --space-8: 32px;
+      --space-12: 48px; --space-16: 64px; --space-24: 96px; --space-32: 128px;
+
+      /* Layout */
+      --max-w: 1200px;
+      --max-w-prose: 720px;
+      --nav-h: 76px;
+
+      /* Motion */
+      --ease: cubic-bezier(0.4, 0, 0.2, 1);
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --t-fast: 200ms;
+      --t-base: 300ms;
+      --t-slow: 500ms;
+
+      /* Font families */
+      --font-ar: 'Tajawal', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+      --font-en: 'Inter', 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-display-en: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg-body: #0b1020;
+      --bg-surface: #131a2e;
+      --bg-subtle: #0f1528;
+      --bg-muted: #1a2238;
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-tertiary: #94a3b8;
+      --border: #1f2a44;
+      --border-strong: #2a3658;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.55), 0 4px 6px -4px rgba(0, 0, 0, 0.45);
+      --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+      --shadow-2xl: 0 30px 60px -15px rgba(0, 0, 0, 0.7);
+    }
+
+    html[lang="ar"] body { font-family: var(--font-ar); }
+    html[lang="en"] body { font-family: var(--font-en); }
+    body { background: var(--bg-body); color: var(--text-primary); transition: background var(--t-base) var(--ease), color var(--t-base) var(--ease); }
+
+    /* ============================================
+       3. TYPOGRAPHY UTILITIES
+       ============================================ */
+    .display-1 { font-size: clamp(2.5rem, 5.2vw, 4.5rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
+    .h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.015em; }
+    .h2 { font-size: clamp(1.625rem, 3vw, 2.25rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
+    .h3 { font-size: 1.375rem; font-weight: 600; line-height: 1.3; }
+    .lead { font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: var(--text-secondary); line-height: 1.7; max-width: 64ch; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--primary-700); background: var(--primary-50); padding: 6px 14px; border-radius: var(--radius-full); border: 1px solid var(--primary-100); }
+    [data-theme="dark"] .eyebrow { background: rgba(59, 130, 246, 0.12); color: var(--primary-300); border-color: rgba(59, 130, 246, 0.25); }
+    .small { font-size: 0.875rem; color: var(--text-tertiary); }
+
+    /* English headings use display font */
+    html[lang="en"] .display-1, html[lang="en"] .h1, html[lang="en"] .h2 { font-family: var(--font-display-en); }
+
+    /* ============================================
+       4. LAYOUT PRIMITIVES
+       ============================================ */
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 var(--space-6); }
+    .section { padding: clamp(64px, 9vw, 120px) 0; position: relative; }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto var(--space-12); display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .section-head .lead { margin-inline: auto; }
+    .grid { display: grid; gap: var(--space-6); }
+
+    /* ============================================
+       5. BUTTONS
+       ============================================ */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: var(--radius-md); font-weight: 600; font-size: 0.95rem; transition: transform var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease), background var(--t-fast) var(--ease), color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease); white-space: nowrap; line-height: 1; border: 1px solid transparent; user-select: none; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+    .btn-lg { padding: 16px 28px; font-size: 1rem; }
+    .btn-primary { background: var(--primary-900); color: #fff; box-shadow: var(--shadow-md); }
+    .btn-primary:hover { background: var(--primary-800); box-shadow: var(--shadow-lg); }
+    [data-theme="dark"] .btn-primary { background: var(--primary-500); }
+    [data-theme="dark"] .btn-primary:hover { background: var(--primary-400); }
+    .btn-secondary { background: var(--bg-surface); color: var(--text-primary); border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+    .btn-secondary:hover { border-color: var(--text-secondary); box-shadow: var(--shadow-md); }
+    .btn-accent { background: var(--accent-500); color: #2a1a08; box-shadow: var(--shadow-md); }
+    .btn-accent:hover { background: var(--accent-400); }
+    .btn-ghost { background: transparent; color: var(--text-primary); }
+    .btn-ghost:hover { background: var(--bg-muted); }
+    .btn .arrow { transition: transform var(--t-fast) var(--ease); }
+    html[dir="rtl"] .btn .arrow { transform: rotate(180deg); }
+    .btn:hover .arrow { transform: translateX(3px); }
+    html[dir="rtl"] .btn:hover .arrow { transform: rotate(180deg) translateX(3px); }
+
+    /* ============================================
+       6. NAVIGATION
+       ============================================ */
+    .reading-progress { position: fixed; top: 0; inset-inline-start: 0; height: 3px; width: 0; background: linear-gradient(90deg, var(--primary-700), var(--accent-500)); z-index: 100; transition: width 80ms linear; }
+    .navbar { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg-body) 78%, transparent); backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); border-bottom: 1px solid transparent; transition: border-color var(--t-base) var(--ease), background var(--t-base) var(--ease); }
+    .navbar.scrolled { border-bottom-color: var(--border); background: color-mix(in srgb, var(--bg-body) 92%, transparent); }
+    .nav-inner { display: flex; align-items: center; gap: var(--space-6); height: var(--nav-h); }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; letter-spacing: -0.01em; }
+    .brand-mark { width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, var(--primary-800), var(--primary-950)); color: var(--accent-400); display: grid; place-items: center; font-family: 'Plus Jakarta Sans', serif; font-weight: 800; box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255,255,255,0.08); }
+    .nav-links { display: flex; gap: 4px; margin-inline: auto; }
+    .nav-links a { padding: 8px 14px; border-radius: var(--radius-sm); font-size: 0.93rem; color: var(--text-secondary); font-weight: 500; transition: color var(--t-fast) var(--ease), background var(--t-fast) var(--ease); }
+    .nav-links a:hover { color: var(--text-primary); background: var(--bg-muted); }
+    .nav-actions { display: flex; align-items: center; gap: 6px; }
+    .icon-btn { width: 40px; height: 40px; border-radius: var(--radius-md); display: grid; place-items: center; color: var(--text-secondary); transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease); }
+    .icon-btn:hover { background: var(--bg-muted); color: var(--text-primary); }
+    .lang-btn { padding: 0 12px; width: auto; height: 40px; font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; gap: 6px; display: inline-flex; align-items: center; border-radius: var(--radius-md); color: var(--text-secondary); transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease); }
+    .lang-btn:hover { background: var(--bg-muted); color: var(--text-primary); }
+    .mobile-toggle { display: none; }
+
+    /* ============================================
+       7. HERO
+       ============================================ */
+    .hero { position: relative; padding: clamp(48px, 6vw, 96px) 0 clamp(64px, 8vw, 120px); overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(40px, 6vw, 80px); align-items: center; }
+    .hero-copy { display: flex; flex-direction: column; gap: 24px; max-width: 620px; }
+    .hero h1 { color: var(--text-primary); }
+    .hero h1 .accent { background: linear-gradient(180deg, transparent 65%, rgba(245, 185, 98, 0.35) 65%); padding: 0 6px; }
+    [data-theme="dark"] .hero h1 .accent { background: linear-gradient(180deg, transparent 65%, rgba(245, 185, 98, 0.25) 65%); }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+    .play-icon { width: 22px; height: 22px; border-radius: 50%; background: var(--primary-900); color: var(--accent-400); display: grid; place-items: center; flex-shrink: 0; }
+    [data-theme="dark"] .play-icon { background: var(--accent-500); color: var(--primary-950); }
+    .trust { display: flex; flex-wrap: wrap; gap: 28px; padding-top: 16px; align-items: center; border-top: 1px solid var(--border); margin-top: 8px; }
+    .trust-item { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; color: var(--text-secondary); }
+    .avatars { display: inline-flex; }
+    .avatars img { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--bg-body); object-fit: cover; }
+    .avatars img:not(:first-child) { margin-inline-start: -10px; }
+    .stars { color: var(--accent-500); letter-spacing: 1px; }
+    .hero-visual { position: relative; min-height: 480px; }
+    .hero-portrait { position: relative; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-2xl); aspect-ratio: 4 / 5; max-width: 460px; margin-inline-start: auto; transform: rotate(-1deg); transition: transform var(--t-slow) var(--ease-out); }
+    .hero-portrait:hover { transform: rotate(0deg) scale(1.01); }
+    .hero-portrait img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-portrait::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(15, 23, 42, 0.35)); }
+    .float-card { position: absolute; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 14px 16px; box-shadow: var(--shadow-xl); display: flex; align-items: center; gap: 12px; font-size: 0.88rem; font-weight: 600; }
+    .float-card.fc-1 { top: 8%; inset-inline-start: -4%; animation: float-y 6s ease-in-out infinite; }
+    .float-card.fc-2 { bottom: 22%; inset-inline-start: -10%; animation: float-y 7s ease-in-out infinite 1s; }
+    .float-card.fc-3 { bottom: 6%; inset-inline-end: 6%; animation: float-y 8s ease-in-out infinite 0.5s; }
+    @keyframes float-y { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .fc-icon { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; }
+    .fc-icon.green { background: rgba(16, 185, 129, 0.12); color: var(--success); }
+    .fc-icon.gold { background: rgba(212, 165, 116, 0.18); color: var(--accent-600); }
+    .fc-icon.blue { background: var(--primary-50); color: var(--primary-700); }
+    [data-theme="dark"] .fc-icon.blue { background: rgba(59,130,246,0.15); color: var(--primary-300); }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--success); position: relative; }
+    .pulse-dot::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: var(--success); animation: pulse 2s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: 0.6; } 100% { transform: scale(3); opacity: 0; } }
+    .hero-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+    .hero-bg::before { content: ''; position: absolute; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(59, 130, 246, 0.10), transparent 60%); top: -10%; inset-inline-end: -10%; }
+    .hero-bg::after { content: ''; position: absolute; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle, rgba(245, 185, 98, 0.10), transparent 60%); bottom: -15%; inset-inline-start: -10%; }
+    .grid-pattern { position: absolute; inset: 0; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 56px 56px; opacity: 0.35; mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%); -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%); }
+
+    /* ============================================
+       8. LOGOS MARQUEE
+       ============================================ */
+    .logos { padding: 48px 0; border-block: 1px solid var(--border); background: var(--bg-subtle); }
+    .logos-title { text-align: center; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 24px; }
+    .marquee { overflow: hidden; mask-image: linear-gradient(90deg, transparent, black 15%, black 85%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, black 15%, black 85%, transparent); }
+    .marquee-track { display: flex; gap: 64px; width: max-content; animation: scroll 30s linear infinite; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    html[dir="rtl"] .marquee-track { animation-direction: reverse; }
+    .logo-item { display: inline-flex; align-items: center; gap: 10px; color: var(--text-tertiary); font-weight: 600; font-size: 0.95rem; opacity: 0.7; transition: opacity var(--t-fast) var(--ease); }
+    .logo-item:hover { opacity: 1; }
+
+    /* ============================================
+       9. ABOUT
+       ============================================ */
+    .about-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(40px, 6vw, 72px); align-items: center; }
+    .about-visual { position: relative; }
+    .about-img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); }
+    .about-img-2 { position: absolute; width: 45%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-lg); bottom: -32px; inset-inline-end: -24px; box-shadow: var(--shadow-xl); border: 6px solid var(--bg-body); }
+    .qualifications { display: grid; gap: 12px; margin-top: 24px; }
+    .qual-item { display: flex; align-items: flex-start; gap: 12px; }
+    .check { flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--primary-50); color: var(--primary-700); display: grid; place-items: center; margin-top: 2px; }
+    [data-theme="dark"] .check { background: rgba(59,130,246,0.15); color: var(--primary-300); }
+    .pull-quote { margin-top: 32px; padding: 24px 28px; background: linear-gradient(135deg, var(--primary-900), var(--primary-800)); color: #fff; border-radius: var(--radius-lg); position: relative; font-size: 1.05rem; font-weight: 500; line-height: 1.75; box-shadow: var(--shadow-lg); }
+    .pull-quote::before { content: '"'; position: absolute; top: -16px; inset-inline-start: 20px; font-size: 5rem; line-height: 1; color: var(--accent-400); font-family: Georgia, serif; opacity: 0.45; }
+    .pull-quote cite { display: block; margin-top: 12px; font-size: 0.85rem; font-weight: 600; color: var(--accent-400); font-style: normal; }
+    .about-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .stat-num { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 800; color: var(--primary-900); line-height: 1; letter-spacing: -0.02em; }
+    [data-theme="dark"] .stat-num { color: var(--primary-300); }
+    .stat-lbl { font-size: 0.82rem; color: var(--text-tertiary); margin-top: 6px; font-weight: 500; }
+
+    /* ============================================
+       10. SUBJECTS
+       ============================================ */
+    .subjects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .subject-card { position: relative; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 40px; overflow: hidden; transition: transform var(--t-base) var(--ease), box-shadow var(--t-base) var(--ease), border-color var(--t-base) var(--ease); }
+    .subject-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-xl); border-color: var(--border-strong); }
+    .subject-card::before { content: ''; position: absolute; inset-inline-end: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; opacity: 0.08; transition: transform var(--t-slow) var(--ease); }
+    .subject-card.math::before { background: var(--primary-700); }
+    .subject-card.english::before { background: var(--accent-500); }
+    .subject-card:hover::before { transform: scale(1.15); }
+    .subj-icon { width: 56px; height: 56px; border-radius: var(--radius-md); display: grid; place-items: center; margin-bottom: 20px; }
+    .subj-icon.math { background: var(--primary-50); color: var(--primary-700); }
+    .subj-icon.english { background: rgba(212, 165, 116, 0.15); color: var(--accent-600); }
+    [data-theme="dark"] .subj-icon.math { background: rgba(59,130,246,0.15); color: var(--primary-300); }
+    .subject-card h3 { font-size: 1.6rem; margin-bottom: 8px; }
+    .subject-card p { color: var(--text-secondary); margin-bottom: 20px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .tag { padding: 5px 12px; border-radius: var(--radius-full); background: var(--bg-muted); font-size: 0.82rem; color: var(--text-secondary); font-weight: 500; }
+    .levels { display: flex; align-items: center; gap: 8px; font-size: 0.88rem; color: var(--text-tertiary); margin-bottom: 24px; flex-wrap: wrap; }
+    .levels span { padding: 4px 10px; border-radius: var(--radius-sm); background: var(--bg-muted); }
+    .levels svg { flex-shrink: 0; opacity: 0.5; }
+    html[dir="rtl"] .levels svg { transform: rotate(180deg); }
+    .subj-link { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--primary-700); font-size: 0.93rem; transition: gap var(--t-fast) var(--ease); }
+    .subj-link:hover { gap: 10px; }
+    [data-theme="dark"] .subj-link { color: var(--primary-300); }
+
+    /* ============================================
+       11. METHODOLOGY
+       ============================================ */
+    .method-bg { background: var(--bg-subtle); }
+    .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; counter-reset: step; }
+    .timeline::before { content: ''; position: absolute; top: 40px; inset-inline-start: 8%; inset-inline-end: 8%; height: 2px; background: linear-gradient(90deg, var(--primary-700), var(--accent-500)); opacity: 0.25; }
+    .step { position: relative; padding: 0 16px; text-align: start; }
+    .step-num { width: 80px; height: 80px; border-radius: 50%; background: var(--bg-surface); border: 2px solid var(--border); display: grid; place-items: center; font-family: var(--font-display-en); font-size: 1.4rem; font-weight: 800; color: var(--primary-900); margin-bottom: 24px; box-shadow: var(--shadow-md); position: relative; z-index: 1; }
+    [data-theme="dark"] .step-num { color: var(--accent-400); }
+    .step-icon { width: 36px; height: 36px; border-radius: var(--radius-sm); background: var(--primary-50); color: var(--primary-700); display: grid; place-items: center; margin-bottom: 16px; }
+    [data-theme="dark"] .step-icon { background: rgba(59,130,246,0.15); color: var(--primary-300); }
+    .step h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .step p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.65; }
+
+    /* ============================================
+       12. PRICING
+       ============================================ */
+    .billing-toggle { display: inline-flex; padding: 4px; background: var(--bg-muted); border-radius: var(--radius-full); margin: 0 auto 48px; }
+    .billing-toggle button { padding: 8px 20px; border-radius: var(--radius-full); font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); transition: all var(--t-fast) var(--ease); display: inline-flex; align-items: center; gap: 8px; }
+    .billing-toggle button.active { background: var(--bg-surface); color: var(--text-primary); box-shadow: var(--shadow-sm); }
+    .discount-badge { font-size: 0.7rem; padding: 2px 8px; border-radius: var(--radius-full); background: rgba(16, 185, 129, 0.15); color: var(--success); font-weight: 700; }
+    .pricing-grid { display: grid; grid-template-columns: 1fr 1.08fr 1fr; gap: 20px; align-items: stretch; max-width: 1100px; margin: 0 auto; }
+    .price-card { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 36px 32px; display: flex; flex-direction: column; transition: transform var(--t-base) var(--ease), box-shadow var(--t-base) var(--ease); position: relative; }
+    .price-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
+    .price-card.featured { border-color: var(--accent-500); background: linear-gradient(180deg, var(--bg-surface), color-mix(in srgb, var(--accent-500) 4%, var(--bg-surface))); transform: translateY(-8px); box-shadow: var(--shadow-xl); }
+    .price-card.featured:hover { transform: translateY(-12px); }
+    .popular-tag { position: absolute; top: -14px; inset-inline-start: 50%; transform: translateX(-50%); background: var(--primary-900); color: var(--accent-400); font-size: 0.75rem; font-weight: 700; padding: 6px 14px; border-radius: var(--radius-full); letter-spacing: 0.05em; box-shadow: var(--shadow-md); }
+    html[dir="rtl"] .popular-tag { transform: translateX(50%); }
+    .plan-icon { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 16px; }
+    .plan-icon.s1 { background: var(--primary-50); color: var(--primary-700); }
+    .plan-icon.s2 { background: rgba(245, 185, 98, 0.15); color: var(--accent-600); }
+    .plan-icon.s3 { background: rgba(139, 92, 246, 0.12); color: #7c3aed; }
+    [data-theme="dark"] .plan-icon.s1 { background: rgba(59,130,246,0.15); color: var(--primary-300); }
+    [data-theme="dark"] .plan-icon.s3 { background: rgba(167, 139, 250, 0.15); color: #a78bfa; }
+    .plan-name { font-size: 1.05rem; font-weight: 700; color: var(--text-primary); }
+    .plan-name-en { font-size: 0.82rem; color: var(--text-tertiary); font-weight: 500; margin-top: 2px; }
+    .plan-price { display: flex; align-items: baseline; gap: 8px; margin: 20px 0 6px; }
+    .plan-price .amount { font-family: var(--font-display-en); font-size: 2.75rem; font-weight: 800; color: var(--text-primary); letter-spacing: -0.02em; line-height: 1; }
+    .plan-price .currency { font-size: 1rem; font-weight: 600; color: var(--text-secondary); }
+    .plan-price .period { color: var(--text-tertiary); font-size: 0.92rem; }
+    .plan-tagline { color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px dashed var(--border); }
+    .feature-list { display: grid; gap: 10px; margin-bottom: 28px; flex: 1; }
+    .feature-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.92rem; color: var(--text-secondary); line-height: 1.55; }
+    .feature-list .check-sm { flex-shrink: 0; width: 18px; height: 18px; border-radius: 50%; background: var(--success); color: #fff; display: grid; place-items: center; margin-top: 2px; }
+    .price-card .btn { width: 100%; }
+    .payment-note { text-align: center; margin-top: 32px; color: var(--text-tertiary); font-size: 0.88rem; display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .payment-methods { display: inline-flex; gap: 8px; align-items: center; }
+    .payment-methods .pm { padding: 4px 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: 0.78rem; font-weight: 600; background: var(--bg-surface); color: var(--text-secondary); }
+
+    /* ============================================
+       13. STATS
+       ============================================ */
+    .stats-section { background: linear-gradient(135deg, var(--primary-950), var(--primary-900) 60%, var(--primary-800)); color: #fff; position: relative; overflow: hidden; }
+    .stats-section::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 30%, rgba(245, 185, 98, 0.18), transparent 50%), radial-gradient(circle at 80% 70%, rgba(59, 130, 246, 0.18), transparent 50%); }
+    .stats-section .container { position: relative; z-index: 1; }
+    .stats-section .section-head { color: #fff; }
+    .stats-section .section-head h2 { color: #fff; }
+    .stats-section .lead { color: rgba(255, 255, 255, 0.7); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .stat-card { text-align: center; padding: 24px; }
+    .stat-card .stat-num { font-family: var(--font-display-en); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; color: var(--accent-400); line-height: 1; letter-spacing: -0.03em; }
+    .stat-card .stat-lbl { color: rgba(255, 255, 255, 0.75); font-size: 0.95rem; margin-top: 12px; }
+
+    /* ============================================
+       14. TESTIMONIALS
+       ============================================ */
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .testimonial { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; display: flex; flex-direction: column; gap: 16px; transition: transform var(--t-base) var(--ease), box-shadow var(--t-base) var(--ease); }
+    .testimonial:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+    .testimonial.featured { grid-row: span 2; background: linear-gradient(160deg, var(--primary-900), var(--primary-800)); color: #fff; border-color: transparent; }
+    .testimonial.featured .t-text, .testimonial.featured .t-name { color: #fff; }
+    .testimonial.featured .t-role { color: rgba(255,255,255,0.7); }
+    .quote-mark { font-family: Georgia, serif; font-size: 3rem; line-height: 0.5; color: var(--accent-500); }
+    .testimonial.featured .quote-mark { color: var(--accent-400); }
+    .t-text { color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem; flex: 1; }
+    .t-rating { color: var(--accent-500); letter-spacing: 1px; font-size: 0.9rem; }
+    .t-author { display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .testimonial.featured .t-author { border-top-color: rgba(255,255,255,0.1); }
+    .t-author img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+    .t-name { font-weight: 700; font-size: 0.95rem; }
+    .t-role { font-size: 0.82rem; color: var(--text-tertiary); }
+    .t-video { position: relative; cursor: pointer; aspect-ratio: 4/3; overflow: hidden; border-radius: var(--radius-md); }
+    .t-video img { width: 100%; height: 100%; object-fit: cover; }
+    .t-video::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent, rgba(0,0,0,0.4)); }
+    .t-video .play-overlay { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60px; height: 60px; border-radius: 50%; background: rgba(255,255,255,0.95); display: grid; place-items: center; color: var(--primary-900); z-index: 1; transition: transform var(--t-fast) var(--ease); }
+    .t-video:hover .play-overlay { transform: translate(-50%, -50%) scale(1.1); }
+
+    /* ============================================
+       15. FAQ
+       ============================================ */
+    .faq-layout { display: grid; grid-template-columns: 1fr 1.8fr; gap: 56px; align-items: start; }
+    .faq-aside { position: sticky; top: calc(var(--nav-h) + 32px); }
+    .faq-aside .lead { margin-top: 16px; }
+    .faq-aside .contact-link { margin-top: 20px; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--primary-700); }
+    [data-theme="dark"] .faq-aside .contact-link { color: var(--primary-300); }
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; transition: border-color var(--t-fast) var(--ease); }
+    .faq-item[open] { border-color: var(--border-strong); }
+    .faq-item summary { padding: 18px 22px; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none; font-size: 0.98rem; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bg-muted); color: var(--text-secondary); display: grid; place-items: center; font-size: 1.2rem; font-weight: 500; transition: transform var(--t-base) var(--ease), background var(--t-base) var(--ease); line-height: 1; }
+    .faq-item[open] summary::after { content: '−'; transform: rotate(180deg); background: var(--primary-900); color: var(--accent-400); }
+    .faq-body { padding: 0 22px 20px; color: var(--text-secondary); line-height: 1.7; font-size: 0.94rem; }
+
+    /* ============================================
+       16. CTA BANNER
+       ============================================ */
+    .cta-banner { padding: clamp(56px, 8vw, 96px) 0; }
+    .cta-card { background: linear-gradient(135deg, var(--primary-950) 0%, var(--primary-800) 100%); border-radius: var(--radius-xl); padding: clamp(40px, 6vw, 72px); position: relative; overflow: hidden; text-align: center; color: #fff; box-shadow: var(--shadow-2xl); }
+    .cta-card::before { content: ''; position: absolute; inset-inline-end: -120px; top: -120px; width: 360px; height: 360px; border-radius: 50%; background: radial-gradient(circle, rgba(245, 185, 98, 0.4), transparent 60%); }
+    .cta-card::after { content: ''; position: absolute; inset-inline-start: -100px; bottom: -100px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(59, 130, 246, 0.35), transparent 60%); }
+    .cta-card > * { position: relative; z-index: 1; }
+    .cta-card h2 { color: #fff; max-width: 720px; margin: 0 auto 16px; }
+    .cta-card p { color: rgba(255, 255, 255, 0.8); max-width: 580px; margin: 0 auto 28px; }
+    .cta-actions { display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .btn-wa { background: #25D366; color: #fff; }
+    .btn-wa:hover { background: #1ebe5b; }
+    .btn-on-dark { background: #fff; color: var(--primary-900); }
+    .btn-on-dark:hover { background: rgba(255,255,255,0.92); }
+
+    /* ============================================
+       17. CONTACT
+       ============================================ */
+    .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; }
+    .contact-form { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 36px; box-shadow: var(--shadow-md); }
+    .form-row { display: grid; gap: 18px; }
+    .form-row.two { grid-template-columns: 1fr 1fr; }
+    .field { display: flex; flex-direction: column; gap: 8px; }
+    .field label { font-size: 0.88rem; font-weight: 600; color: var(--text-primary); }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px 14px; background: var(--bg-body); border: 1px solid var(--border); border-radius: var(--radius-sm); transition: border-color var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease); color: var(--text-primary); font-size: 0.95rem; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--primary-500); box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15); }
+    .field textarea { resize: vertical; min-height: 120px; font-family: inherit; }
+    .field .err { font-size: 0.8rem; color: var(--danger); display: none; }
+    .field.invalid input, .field.invalid select, .field.invalid textarea { border-color: var(--danger); }
+    .field.invalid .err { display: block; }
+    .consent { display: flex; gap: 10px; align-items: flex-start; font-size: 0.88rem; color: var(--text-secondary); cursor: pointer; }
+    .consent input { width: 18px; height: 18px; accent-color: var(--primary-700); margin-top: 2px; flex-shrink: 0; }
+    .contact-info { display: flex; flex-direction: column; gap: 24px; }
+    .info-card { display: flex; gap: 14px; padding: 18px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-md); transition: border-color var(--t-fast) var(--ease), transform var(--t-fast) var(--ease); }
+    .info-card:hover { border-color: var(--border-strong); transform: translateX(4px); }
+    html[dir="rtl"] .info-card:hover { transform: translateX(-4px); }
+    .info-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--primary-50); color: var(--primary-700); display: grid; place-items: center; flex-shrink: 0; }
+    [data-theme="dark"] .info-icon { background: rgba(59,130,246,0.15); color: var(--primary-300); }
+    .info-label { font-size: 0.78rem; color: var(--text-tertiary); font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 4px; }
+    .info-value { font-weight: 600; font-size: 0.95rem; }
+    .socials { display: flex; gap: 8px; margin-top: 8px; }
+    .socials a { width: 38px; height: 38px; border-radius: 10px; background: var(--bg-muted); color: var(--text-secondary); display: grid; place-items: center; transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease); }
+    .socials a:hover { background: var(--primary-900); color: var(--accent-400); }
+
+    /* ============================================
+       18. FOOTER
+       ============================================ */
+    .footer { background: var(--gray-950); color: rgba(255, 255, 255, 0.7); padding: 64px 0 0; }
+    [data-theme="dark"] .footer { background: #050816; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.4fr; gap: 40px; }
+    .footer-brand { display: flex; flex-direction: column; gap: 16px; }
+    .footer-brand .brand { color: #fff; }
+    .footer-about { color: rgba(255, 255, 255, 0.55); font-size: 0.9rem; line-height: 1.7; max-width: 320px; }
+    .footer h4 { color: #fff; font-size: 0.95rem; margin-bottom: 16px; font-weight: 700; }
+    .footer ul li { padding: 4px 0; }
+    .footer ul a { color: rgba(255, 255, 255, 0.6); font-size: 0.9rem; transition: color var(--t-fast) var(--ease); }
+    .footer ul a:hover { color: var(--accent-400); }
+    .newsletter { display: flex; gap: 8px; margin-top: 12px; }
+    .newsletter input { flex: 1; padding: 10px 12px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--radius-sm); color: #fff; font-size: 0.88rem; }
+    .newsletter input::placeholder { color: rgba(255,255,255,0.4); }
+    .newsletter button { padding: 10px 16px; background: var(--accent-500); color: #1a1208; border-radius: var(--radius-sm); font-weight: 700; font-size: 0.85rem; transition: background var(--t-fast) var(--ease); }
+    .newsletter button:hover { background: var(--accent-400); }
+    .footer-bottom { margin-top: 56px; padding: 24px 0; border-top: 1px solid rgba(255, 255, 255, 0.08); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 0.85rem; color: rgba(255, 255, 255, 0.45); }
+    .footer-bottom a { color: rgba(255, 255, 255, 0.6); margin: 0 8px; transition: color var(--t-fast) var(--ease); }
+    .footer-bottom a:hover { color: var(--accent-400); }
+
+    /* ============================================
+       19. FLOATING ELEMENTS
+       ============================================ */
+    .wa-fab { position: fixed; bottom: 24px; inset-inline-end: 24px; width: 56px; height: 56px; border-radius: 50%; background: #25D366; color: #fff; display: grid; place-items: center; box-shadow: var(--shadow-xl); z-index: 40; transition: transform var(--t-fast) var(--ease); }
+    .wa-fab:hover { transform: scale(1.08); }
+    .wa-fab::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; background: #25D366; opacity: 0.4; animation: pulse 2.5s ease-out infinite; z-index: -1; }
+    .to-top { position: fixed; bottom: 24px; inset-inline-start: 24px; width: 44px; height: 44px; border-radius: 50%; background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--border); display: grid; place-items: center; box-shadow: var(--shadow-lg); z-index: 40; opacity: 0; pointer-events: none; transition: opacity var(--t-base) var(--ease), transform var(--t-base) var(--ease); transform: translateY(20px); }
+    .to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+
+    /* ============================================
+       20. MODAL
+       ============================================ */
+    .modal { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.7); display: none; align-items: center; justify-content: center; z-index: 100; padding: 24px; backdrop-filter: blur(6px); }
+    .modal.open { display: flex; animation: fadeIn 200ms var(--ease); }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .modal-body { background: var(--bg-surface); border-radius: var(--radius-lg); max-width: 720px; width: 100%; aspect-ratio: 16/9; position: relative; overflow: hidden; box-shadow: var(--shadow-2xl); }
+    .modal-close { position: absolute; top: 12px; inset-inline-end: 12px; width: 36px; height: 36px; border-radius: 50%; background: rgba(0, 0, 0, 0.6); color: #fff; display: grid; place-items: center; z-index: 1; transition: background var(--t-fast) var(--ease); }
+    .modal-close:hover { background: rgba(0, 0, 0, 0.85); }
+
+    /* ============================================
+       21. TOAST
+       ============================================ */
+    .toast { position: fixed; bottom: 100px; inset-inline-end: 24px; padding: 14px 20px; background: var(--gray-900); color: #fff; border-radius: var(--radius-md); box-shadow: var(--shadow-xl); display: flex; align-items: center; gap: 10px; font-size: 0.92rem; font-weight: 500; z-index: 60; transform: translateY(120%); transition: transform var(--t-base) var(--ease-out); max-width: 360px; }
+    .toast.show { transform: translateY(0); }
+    .toast.success { background: var(--success); }
+
+    /* ============================================
+       22. SCROLL REVEAL
+       ============================================ */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out); }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .reveal[data-delay="1"] { transition-delay: 80ms; }
+    .reveal[data-delay="2"] { transition-delay: 160ms; }
+    .reveal[data-delay="3"] { transition-delay: 240ms; }
+    .reveal[data-delay="4"] { transition-delay: 320ms; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    /* ============================================
+       23. MOBILE MENU
+       ============================================ */
+    .mobile-menu { position: fixed; top: 0; inset-inline-end: 0; width: min(82vw, 360px); height: 100vh; background: var(--bg-surface); z-index: 70; padding: 24px; display: flex; flex-direction: column; gap: 20px; transform: translateX(100%); transition: transform var(--t-base) var(--ease); box-shadow: var(--shadow-2xl); }
+    html[dir="rtl"] .mobile-menu { transform: translateX(-100%); }
+    .mobile-menu.open { transform: translateX(0); }
+    .mobile-menu-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    .mobile-menu nav { display: flex; flex-direction: column; gap: 4px; }
+    .mobile-menu nav a { padding: 12px 14px; border-radius: var(--radius-sm); color: var(--text-primary); font-weight: 500; }
+    .mobile-menu nav a:hover { background: var(--bg-muted); }
+    .menu-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 60; opacity: 0; pointer-events: none; transition: opacity var(--t-base) var(--ease); }
+    .menu-backdrop.show { opacity: 1; pointer-events: auto; }
+
+    /* ============================================
+       24. RESPONSIVE
+       ============================================ */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 56px; }
+      .hero-visual { min-height: 420px; max-width: 460px; margin: 0 auto; }
+      .about-grid { grid-template-columns: 1fr; gap: 56px; }
+      .about-visual { max-width: 460px; margin: 0 auto; }
+      .timeline { grid-template-columns: repeat(2, 1fr); gap: 40px 32px; }
+      .timeline::before { display: none; }
+      .pricing-grid { grid-template-columns: 1fr; max-width: 460px; }
+      .price-card.featured { transform: none; }
+      .price-card.featured:hover { transform: translateY(-6px); }
+      .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonial.featured { grid-row: span 1; grid-column: span 2; }
+      .faq-layout { grid-template-columns: 1fr; gap: 32px; }
+      .faq-aside { position: static; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links, .nav-actions .desktop-cta { display: none; }
+      .mobile-toggle { display: grid; }
+      .subjects-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .testimonial.featured { grid-column: span 1; }
+      .about-stats { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .form-row.two { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .float-card.fc-1 { inset-inline-start: 0; }
+      .float-card.fc-2 { inset-inline-start: 0; }
+      .float-card.fc-3 { inset-inline-end: 0; }
+      .payment-note { flex-direction: column; gap: 12px; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 16px; }
+      .section { padding: 64px 0; }
+      .hero { padding: 32px 0 64px; }
+      .hero-portrait { aspect-ratio: 1/1; }
+      .timeline { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .hero-ctas { flex-direction: column; align-items: stretch; }
+      .hero-ctas .btn { width: 100%; }
+      .trust { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Khalid Al-Omari home">
+        <span class="brand-mark">K</span>
+        <span data-i18n="brand">أ. خالد العمري</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#about" data-i18n="nav_about">عنّي</a>
+        <a href="#subjects" data-i18n="nav_subjects">المواد</a>
+        <a href="#method" data-i18n="nav_method">المنهجية</a>
+        <a href="#pricing" data-i18n="nav_pricing">الباقات</a>
+        <a href="#testimonials" data-i18n="nav_reviews">الآراء</a>
+        <a href="#faq" data-i18n="nav_faq">الأسئلة</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langBtn" aria-label="Switch language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span id="langLabel">EN</span>
+        </button>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn-primary desktop-cta" data-i18n="cta_book">احجز حصة مجانية</a>
+        <button class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <aside class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <span class="brand"><span class="brand-mark">K</span><span data-i18n="brand">أ. خالد العمري</span></span>
+      <button class="icon-btn" id="mobileClose" aria-label="Close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <nav>
+      <a href="#about" data-i18n="nav_about">عنّي</a>
+      <a href="#subjects" data-i18n="nav_subjects">المواد</a>
+      <a href="#method" data-i18n="nav_method">المنهجية</a>
+      <a href="#pricing" data-i18n="nav_pricing">الباقات</a>
+      <a href="#testimonials" data-i18n="nav_reviews">الآراء</a>
+      <a href="#faq" data-i18n="nav_faq">الأسئلة</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary" data-i18n="cta_book">احجز حصة مجانية</a>
+  </aside>
+
+  <main id="top">
+    <!-- ============================================
+         HERO
+         ============================================ -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="grid-pattern"></div>
+      </div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow reveal" data-delay="1">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span data-i18n="hero_eyebrow">معلم معتمد · خبرة 12 سنة</span>
+            </span>
+            <h1 class="display-1 reveal" data-delay="2">
+              <span data-i18n="hero_title_1">نتائج حقيقية في</span>
+              <span class="accent" data-i18n="hero_title_2">الرياضيات والإنجليزية</span>
+            </h1>
+            <p class="lead reveal" data-delay="3" data-i18n="hero_subtitle">
+              أُساعد طلاب المرحلتين المتوسطة والثانوية على فهم المادة من جذورها، لا حفظها مؤقتاً. خطة دراسية مخصّصة لكل طالب، حصص تفاعلية، ومتابعة أسبوعية تظهر في درجاته.
+            </p>
+            <div class="hero-ctas reveal" data-delay="4">
+              <a href="#contact" class="btn btn-primary btn-lg">
+                <span data-i18n="hero_cta_primary">ابدأ رحلتك التعليمية</span>
+                <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <button class="btn btn-secondary btn-lg" id="videoBtn">
+                <span class="play-icon">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </span>
+                <span data-i18n="hero_cta_secondary">شاهد فيديو تعريفي</span>
+              </button>
+            </div>
+            <div class="trust reveal" data-delay="4">
+              <div class="trust-item">
+                <div class="avatars">
+                  <img src="https://i.pravatar.cc/40?img=12" alt="" loading="lazy">
+                  <img src="https://i.pravatar.cc/40?img=23" alt="" loading="lazy">
+                  <img src="https://i.pravatar.cc/40?img=33" alt="" loading="lazy">
+                  <img src="https://i.pravatar.cc/40?img=44" alt="" loading="lazy">
+                </div>
+                <span><strong data-i18n="trust_students">+500 طالب</strong></span>
+              </div>
+              <div class="trust-item">
+                <span class="stars">★★★★★</span>
+                <span data-i18n="trust_rating">4.9/5 تقييم</span>
+              </div>
+              <div class="trust-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="trust_guarantee">ضمان استرداد</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" data-delay="3">
+            <div class="hero-portrait">
+              <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?w=900&auto=format&fit=crop&q=80" alt="Khalid Al-Omari teaching" loading="eager">
+            </div>
+            <div class="float-card fc-1">
+              <div class="fc-icon green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              </div>
+              <div>
+                <div style="font-size:1.1rem;font-weight:800;font-family:var(--font-display-en);">+95%</div>
+                <div style="font-size:0.75rem;color:var(--text-tertiary);font-weight:500;" data-i18n="fc_success">نسبة تحسن</div>
+              </div>
+            </div>
+            <div class="float-card fc-2">
+              <span class="pulse-dot"></span>
+              <div>
+                <div style="font-size:0.85rem;" data-i18n="fc_live_title">حصة مباشرة الآن</div>
+                <div style="font-size:0.72rem;color:var(--text-tertiary);font-weight:500;" data-i18n="fc_live_sub">رياضيات · ثانوي</div>
+              </div>
+            </div>
+            <div class="float-card fc-3">
+              <div class="fc-icon gold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              </div>
+              <div style="font-size:0.85rem;" data-i18n="fc_cert">معتمد رسمياً</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         LOGOS / TRUST BAR
+         ============================================ -->
+    <section class="logos">
+      <div class="container">
+        <p class="logos-title" data-i18n="logos_title">طلابي ينتمون إلى أكثر من 40 مدرسة في المملكة</p>
+        <div class="marquee">
+          <div class="marquee-track">
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2 4 4 8-8 4 4"/></svg> Riyadh Schools</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg> Manarat Academy</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg> Najd Institute</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> Al-Faisaliah School</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 4-9 4-9-4 9-4zM3 10l9 4 9-4M3 14l9 4 9-4"/></svg> Dhahran Tech</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/></svg> Manarah College</span>
+            <!-- duplicate for seamless loop -->
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l2-2 4 4 8-8 4 4"/></svg> Riyadh Schools</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg> Manarat Academy</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg> Najd Institute</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> Al-Faisaliah School</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l9 4-9 4-9-4 9-4zM3 10l9 4 9-4M3 14l9 4 9-4"/></svg> Dhahran Tech</span>
+            <span class="logo-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/></svg> Manarah College</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT
+         ============================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <img class="about-img" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&auto=format&fit=crop&q=80" alt="Teacher in classroom" loading="lazy">
+            <img class="about-img-2" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500&auto=format&fit=crop&q=80" alt="Classroom moment" loading="lazy">
+          </div>
+          <div class="reveal" data-delay="2">
+            <span class="eyebrow" data-i18n="about_eyebrow">عن المعلم</span>
+            <h2 class="h1" style="margin-top:16px;" data-i18n="about_title">تعرّف على معلمك</h2>
+            <p class="lead" style="margin-top:16px;" data-i18n="about_p1">
+              اسمي خالد العمري، أُدرّس الرياضيات والإنجليزية منذ عام 2014. تخرّجت بدرجة الماجستير في المناهج وطرق التدريس من جامعة الملك سعود، وأكملت شهادة TEFL لتدريس الإنجليزية كلغة ثانية. ما أقدّمه ليس مراجعة سريعة قبل الاختبار — بل بناء أساس متين يجعل الطالب قادراً على حل مسائل لم يرَها من قبل.
+            </p>
+            <p style="color:var(--text-secondary);margin-top:16px;line-height:1.75;" data-i18n="about_p2">
+              عملت مع طلاب من المرحلة المتوسطة إلى المستوى الجامعي، ومع المتقدمين لاختبارات IELTS وTOEFL. منهجي بسيط: أفهم أين يقف الطالب الآن، أحدد بدقة أين يجب أن يصل، ثم نسلك معاً أقصر طريق بينهما — مع الكثير من التدريب الفعلي والقليل من النظريات الجافة.
+            </p>
+            <ul class="qualifications">
+              <li class="qual-item">
+                <span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span data-i18n="qual_1">ماجستير في المناهج وطرق التدريس — جامعة الملك سعود</span>
+              </li>
+              <li class="qual-item">
+                <span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span data-i18n="qual_2">شهادة TEFL معتمدة لتدريس الإنجليزية</span>
+              </li>
+              <li class="qual-item">
+                <span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span data-i18n="qual_3">+12 سنة خبرة عملية في التدريس المباشر والأونلاين</span>
+              </li>
+              <li class="qual-item">
+                <span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span data-i18n="qual_4">+500 طالب تخرّج بنجاح إلى المرحلة الجامعية</span>
+              </li>
+              <li class="qual-item">
+                <span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span data-i18n="qual_5">معتمد من هيئة تقويم التعليم والتدريب</span>
+              </li>
+            </ul>
+            <blockquote class="pull-quote">
+              <span data-i18n="quote_text">"لا يوجد طالب ضعيف في الرياضيات — يوجد طالب لم يجد بعد من يشرح له المفهوم بالطريقة التي تناسبه."</span>
+              <cite data-i18n="quote_cite">— خالد العمري</cite>
+            </blockquote>
+            <div class="about-stats">
+              <div>
+                <div class="stat-num" data-count="500" data-suffix="+">0</div>
+                <div class="stat-lbl" data-i18n="stat_students">طالب</div>
+              </div>
+              <div>
+                <div class="stat-num" data-count="12">0</div>
+                <div class="stat-lbl" data-i18n="stat_years">سنة خبرة</div>
+              </div>
+              <div>
+                <div class="stat-num" data-count="95" data-suffix="%">0</div>
+                <div class="stat-lbl" data-i18n="stat_success">نسبة نجاح</div>
+              </div>
+              <div>
+                <div class="stat-num">4.9<span style="font-size:0.6em;color:var(--accent-500);">★</span></div>
+                <div class="stat-lbl" data-i18n="stat_rating">تقييم</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SUBJECTS
+         ============================================ -->
+    <section class="section" id="subjects" style="background:var(--bg-subtle);">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal" data-i18n="subjects_eyebrow">المواد</span>
+          <h2 class="h1 reveal" data-delay="1" data-i18n="subjects_title">المواد التي أُدرّسها</h2>
+          <p class="lead reveal" data-delay="2" data-i18n="subjects_subtitle">تخصص في مادتين فقط — لأنّ الإتقان يحتاج تركيزاً، لا تشتّتاً.</p>
+        </div>
+        <div class="subjects-grid">
+          <article class="subject-card math reveal">
+            <div class="subj-icon math">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="9" y1="10" x2="9" y2="10"/><line x1="12" y1="10" x2="12" y2="10"/><line x1="15" y1="10" x2="15" y2="10"/><line x1="9" y1="14" x2="9" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="15" y1="14" x2="15" y2="14"/><line x1="9" y1="18" x2="15" y2="18"/></svg>
+            </div>
+            <h3 data-i18n="subj_math_title">الرياضيات</h3>
+            <p data-i18n="subj_math_desc">من الأساسيات في الكسور والمعادلات وصولاً إلى التفاضل والتكامل والاحتمالات.</p>
+            <div class="tags">
+              <span class="tag" data-i18n="tag_algebra">الجبر</span>
+              <span class="tag" data-i18n="tag_geometry">الهندسة</span>
+              <span class="tag" data-i18n="tag_stats">الإحصاء</span>
+              <span class="tag" data-i18n="tag_trig">حساب المثلثات</span>
+              <span class="tag" data-i18n="tag_calc">التفاضل</span>
+              <span class="tag" data-i18n="tag_calc2">التكامل</span>
+            </div>
+            <div class="levels">
+              <span data-i18n="level_primary">ابتدائي</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              <span data-i18n="level_high">ثانوي</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              <span data-i18n="level_uni">جامعي</span>
+            </div>
+            <a href="#contact" class="subj-link">
+              <span data-i18n="subj_more">اعرف المزيد</span>
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+
+          <article class="subject-card english reveal" data-delay="2">
+            <div class="subj-icon english">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 data-i18n="subj_eng_title">اللغة الإنجليزية</h3>
+            <p data-i18n="subj_eng_desc">من المحادثة اليومية وقواعد اللغة إلى التحضير لاختبارات IELTS وTOEFL الرسمية.</p>
+            <div class="tags">
+              <span class="tag" data-i18n="tag_speaking">المحادثة</span>
+              <span class="tag" data-i18n="tag_grammar">القواعد</span>
+              <span class="tag" data-i18n="tag_writing">الكتابة</span>
+              <span class="tag" data-i18n="tag_reading">القراءة</span>
+              <span class="tag">IELTS</span>
+              <span class="tag">TOEFL</span>
+            </div>
+            <div class="levels">
+              <span data-i18n="level_beginner">مبتدئ</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              <span data-i18n="level_advanced">متقدم</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              <span data-i18n="level_intl">اختبارات دولية</span>
+            </div>
+            <a href="#contact" class="subj-link">
+              <span data-i18n="subj_more">اعرف المزيد</span>
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         METHODOLOGY
+         ============================================ -->
+    <section class="section" id="method">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal" data-i18n="method_eyebrow">المنهجية</span>
+          <h2 class="h1 reveal" data-delay="1" data-i18n="method_title">كيف أعمل مع كل طالب</h2>
+          <p class="lead reveal" data-delay="2" data-i18n="method_subtitle">أربع مراحل واضحة، نتيجتها خطة لا تترك مكاناً للتخمين أو الارتجال.</p>
+        </div>
+        <div class="timeline">
+          <div class="step reveal" data-delay="1">
+            <div class="step-num">01</div>
+            <div class="step-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3 data-i18n="step_1_title">التقييم المبدئي</h3>
+            <p data-i18n="step_1_desc">اختبار تشخيصي مدته 30 دقيقة لتحديد المستوى الحقيقي، الفجوات المعرفية، ونمط التعلّم الأنسب للطالب.</p>
+          </div>
+          <div class="step reveal" data-delay="2">
+            <div class="step-num">02</div>
+            <div class="step-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+            </div>
+            <h3 data-i18n="step_2_title">الخطة المخصّصة</h3>
+            <p data-i18n="step_2_desc">خطة مكتوبة تحدد الأهداف الأسبوعية، الموارد المطلوبة، ومحطّات القياس — يطّلع عليها الطالب وولي الأمر.</p>
+          </div>
+          <div class="step reveal" data-delay="3">
+            <div class="step-num">03</div>
+            <div class="step-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 data-i18n="step_3_title">التنفيذ التفاعلي</h3>
+            <p data-i18n="step_3_desc">حصص حيّة عبر سبورة رقمية، أمثلة من واقع المنهج، وتطبيق فوري في نفس الحصة — لا واجبات مؤجّلة بلا متابعة.</p>
+          </div>
+          <div class="step reveal" data-delay="4">
+            <div class="step-num">04</div>
+            <div class="step-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3 data-i18n="step_4_title">المتابعة والقياس</h3>
+            <p data-i18n="step_4_desc">تقرير دوري بالأرقام: الحضور، الواجبات، نتائج الاختبارات القصيرة، ومحادثة شهرية مع ولي الأمر.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         PRICING
+         ============================================ -->
+    <section class="section method-bg" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal" data-i18n="pricing_eyebrow">الباقات</span>
+          <h2 class="h1 reveal" data-delay="1" data-i18n="pricing_title">اختر الباقة المناسبة لك</h2>
+          <p class="lead reveal" data-delay="2" data-i18n="pricing_subtitle">أسعار شفافة، بدون رسوم خفية، وبإمكانك إلغاء الاشتراك متى شئت.</p>
+          <div class="billing-toggle reveal" data-delay="3" role="tablist" aria-label="Billing period">
+            <button class="active" data-billing="monthly" data-i18n="billing_monthly">شهري</button>
+            <button data-billing="yearly">
+              <span data-i18n="billing_yearly">سنوي</span>
+              <span class="discount-badge" data-i18n="billing_discount">خصم 15%</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal" data-delay="1">
+            <div class="plan-icon s1">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <div class="plan-name" data-i18n="plan_1_name">الباقة الأساسية</div>
+            <div class="plan-name-en">Starter</div>
+            <div class="plan-price">
+              <span class="amount" data-price-monthly="400" data-price-yearly="340">400</span>
+              <span class="currency" data-i18n="currency">ر.س</span>
+              <span class="period" data-i18n="per_month">/ شهرياً</span>
+            </div>
+            <p class="plan-tagline" data-i18n="plan_1_tagline">مثالية للبدء وقياس النتائج خلال شهر.</p>
+            <ul class="feature-list">
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_1_f1">8 حصص شهرياً (حصتان أسبوعياً)</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_1_f2">مدة الحصة 60 دقيقة</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_1_f3">مادة واحدة (رياضيات أو إنجليزي)</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_1_f4">واجبات وتدريبات أسبوعية</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_1_f5">تقرير أداء شهري</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_1_f6">دعم سريع عبر الواتساب</span></li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary" data-i18n="plan_cta_start">ابدأ الآن</a>
+          </article>
+
+          <article class="price-card featured reveal" data-delay="2">
+            <span class="popular-tag" data-i18n="plan_popular">الأكثر طلباً</span>
+            <div class="plan-icon s2">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="plan-name" data-i18n="plan_2_name">الباقة المتقدمة</div>
+            <div class="plan-name-en">Pro</div>
+            <div class="plan-price">
+              <span class="amount" data-price-monthly="700" data-price-yearly="595">700</span>
+              <span class="currency" data-i18n="currency">ر.س</span>
+              <span class="period" data-i18n="per_month">/ شهرياً</span>
+            </div>
+            <p class="plan-tagline" data-i18n="plan_2_tagline">للطلاب الجادّين في تحسين معدّلهم بشكل ملموس.</p>
+            <ul class="feature-list">
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f1">12 حصة شهرياً (3 حصص أسبوعياً)</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f2">مدة الحصة 75 دقيقة</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f3">المادتان معاً (رياضيات + إنجليزي)</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f4">خطة دراسية مكتوبة ومخصّصة</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f5">اختبار قصير أسبوعياً</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f6">تقارير مفصّلة كل أسبوع</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f7">دعم واتساب طوال الأسبوع</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_2_f8">مكتبة موارد تعليمية</span></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" data-i18n="plan_cta_subscribe">اشترك الآن</a>
+          </article>
+
+          <article class="price-card reveal" data-delay="3">
+            <div class="plan-icon s3">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/><line x1="11" y1="3" x2="8" y2="9"/><line x1="13" y1="3" x2="16" y2="9"/><line x1="2" y1="9" x2="22" y2="9"/></svg>
+            </div>
+            <div class="plan-name" data-i18n="plan_3_name">الباقة الذهبية</div>
+            <div class="plan-name-en">Premium</div>
+            <div class="plan-price">
+              <span class="amount" data-price-monthly="1100" data-price-yearly="935">1100</span>
+              <span class="currency" data-i18n="currency">ر.س</span>
+              <span class="period" data-i18n="per_month">/ شهرياً</span>
+            </div>
+            <p class="plan-tagline" data-i18n="plan_3_tagline">تجربة تعليمية كاملة بأولوية وضمان نتائج.</p>
+            <ul class="feature-list">
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f1">16 حصة شهرياً (4 حصص أسبوعياً)</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f2">مدة الحصة 90 دقيقة</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f3">المادتان + مراجعات مكثفة</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f4">تحضير للاختبارات النهائية</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f5">جلسة شهرية مع ولي الأمر</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f6">مكتبة موارد حصرية</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f7">أولوية في الحجز وإعادة الجدولة</span></li>
+              <li><span class="check-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span><span data-i18n="plan_3_f8">ضمان استرداد 100% خلال أسبوعين</span></li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary" data-i18n="plan_cta_get">احصل عليها</a>
+          </article>
+        </div>
+
+        <div class="payment-note reveal">
+          <span data-i18n="payment_methods_label">نقبل الدفع عبر:</span>
+          <span class="payment-methods">
+            <span class="pm">Mada</span>
+            <span class="pm">Visa</span>
+            <span class="pm">Mastercard</span>
+            <span class="pm">Apple Pay</span>
+            <span class="pm">STC Pay</span>
+          </span>
+          <span style="display:inline-flex;align-items:center;gap:6px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span data-i18n="payment_secure">دفع آمن عبر بوابات معتمدة</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         STATS
+         ============================================ -->
+    <section class="section stats-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal" style="background:rgba(245,185,98,0.15);color:var(--accent-400);border-color:rgba(245,185,98,0.25);" data-i18n="stats_eyebrow">النتائج</span>
+          <h2 class="h1 reveal" data-delay="1" data-i18n="stats_title">أرقام تتحدث عن نفسها</h2>
+          <p class="lead reveal" data-delay="2" data-i18n="stats_subtitle">حصاد 12 سنة من التدريس المنتظم — لا مبالغات تسويقية، فقط ما يمكن إثباته.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card reveal" data-delay="1">
+            <div class="stat-num" data-count="500" data-suffix="+">0</div>
+            <div class="stat-lbl" data-i18n="stat_card_1">طالب درّبتُه شخصياً</div>
+          </div>
+          <div class="stat-card reveal" data-delay="2">
+            <div class="stat-num" data-count="95" data-suffix="%">0</div>
+            <div class="stat-lbl" data-i18n="stat_card_2">سجّلوا تحسناً ملموساً</div>
+          </div>
+          <div class="stat-card reveal" data-delay="3">
+            <div class="stat-num">4.9<span style="color:var(--accent-400);font-size:0.55em;">★</span></div>
+            <div class="stat-lbl" data-i18n="stat_card_3">متوسط تقييم الطلاب</div>
+          </div>
+          <div class="stat-card reveal" data-delay="4">
+            <div class="stat-num" data-count="12000" data-suffix="+">0</div>
+            <div class="stat-lbl" data-i18n="stat_card_4">ساعة تدريس فعلية</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS
+         ============================================ -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal" data-i18n="t_eyebrow">آراء الطلاب</span>
+          <h2 class="h1 reveal" data-delay="1" data-i18n="t_title">ماذا يقول طلابي وأولياء أمورهم</h2>
+          <p class="lead reveal" data-delay="2" data-i18n="t_subtitle">شهادات حقيقية من عائلات سعودية مرّت معي خلال السنوات الماضية.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial featured reveal">
+            <div class="quote-mark">"</div>
+            <p class="t-text" data-i18n="testimonial_1">
+              ابني كان يعاني من الرياضيات لمدة سنتين، ودرجاته تحت 60. بعد ثلاثة أشهر مع الأستاذ خالد، رفع معدّله في الفصل الأخير إلى 88. الفرق ليس في الدرجة فقط — أصبح يحبّ المادة ويسأل من نفسه. ما لاحظتُه أن الأستاذ يربط الدرس بشيء يهتم به الطفل، فيركّز بطريقة لم أرَها مع معلم آخر.
+            </p>
+            <div class="t-rating">★★★★★</div>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/100?img=47" alt="" loading="lazy">
+              <div>
+                <div class="t-name" data-i18n="testimonial_1_name">أم عبدالعزيز</div>
+                <div class="t-role" data-i18n="testimonial_1_role">ولية أمر طالب — صف ثاني متوسط</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial reveal" data-delay="1">
+            <div class="quote-mark">"</div>
+            <p class="t-text" data-i18n="testimonial_2">قدّمت IELTS وحصلت على 7.5 بعد ثلاثة أشهر فقط من التحضير معه. ركّز على Speaking وWriting بطريقة عمليّة جداً.</p>
+            <div class="t-rating">★★★★★</div>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/100?img=15" alt="" loading="lazy">
+              <div>
+                <div class="t-name" data-i18n="testimonial_2_name">ريان السبيعي</div>
+                <div class="t-role" data-i18n="testimonial_2_role">طالب جامعي — هندسة</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial reveal" data-delay="2">
+            <div class="quote-mark">"</div>
+            <p class="t-text" data-i18n="testimonial_3">
+              ما أعجبني هو الالتزام بالخطة وعدم إلغاء الحصص فجأة. التقارير الأسبوعية تخليني أعرف وين بنتي بالضبط وما المطلوب منها. الأسعار معقولة جداً مقابل الجودة.
+            </p>
+            <div class="t-rating">★★★★★</div>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/100?img=27" alt="" loading="lazy">
+              <div>
+                <div class="t-name" data-i18n="testimonial_3_name">فهد الزهراني</div>
+                <div class="t-role" data-i18n="testimonial_3_role">ولي أمر طالبة — أول ثانوي</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial reveal" data-delay="1">
+            <div class="t-video" id="videoTestimonial">
+              <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600&auto=format&fit=crop&q=80" alt="Video testimonial" loading="lazy">
+              <div class="play-overlay">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </div>
+            </div>
+            <p class="t-text" style="margin-top:14px;" data-i18n="testimonial_video_caption">قصة سارة وكيف انتقلت من معدل 70% إلى 96% في الرياضيات خلال فصل دراسي واحد.</p>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/100?img=32" alt="" loading="lazy">
+              <div>
+                <div class="t-name" data-i18n="testimonial_video_name">سارة العتيبي</div>
+                <div class="t-role" data-i18n="testimonial_video_role">طالبة ثالث ثانوي</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial reveal" data-delay="2">
+            <div class="quote-mark">"</div>
+            <p class="t-text" data-i18n="testimonial_4">
+              صبر الأستاذ خالد على ابني خلال الأشهر الأولى كان نقطة التحول. كان يكره الإنجليزي، الآن يقرأ روايات قصيرة بمفرده ويناقشها معي. هذه نتيجة لم أتخيّلها.
+            </p>
+            <div class="t-rating">★★★★★</div>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/100?img=49" alt="" loading="lazy">
+              <div>
+                <div class="t-name" data-i18n="testimonial_4_name">منيرة القحطاني</div>
+                <div class="t-role" data-i18n="testimonial_4_role">ولية أمر طالب — خامس ابتدائي</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial reveal" data-delay="3">
+            <div class="quote-mark">"</div>
+            <p class="t-text" data-i18n="testimonial_5">شرحه للتفاضل والتكامل غيّر علاقتي بالمادة. كنت أحفظ، الآن أفهم. وصلت تخصصي الجامعي بثقة.</p>
+            <div class="t-rating">★★★★★</div>
+            <div class="t-author">
+              <img src="https://i.pravatar.cc/100?img=8" alt="" loading="lazy">
+              <div>
+                <div class="t-name" data-i18n="testimonial_5_name">عبدالله الدوسري</div>
+                <div class="t-role" data-i18n="testimonial_5_role">خرّيج ثانوية عامة — مسار علمي</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FAQ
+         ============================================ -->
+    <section class="section method-bg" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <aside class="faq-aside">
+            <span class="eyebrow reveal" data-i18n="faq_eyebrow">الأسئلة الشائعة</span>
+            <h2 class="h1 reveal" data-delay="1" style="margin-top:16px;" data-i18n="faq_title">إجابات على ما يدور في ذهنك</h2>
+            <p class="lead reveal" data-delay="2" data-i18n="faq_subtitle">جمعتُ أكثر عشرة أسئلة يطرحها أولياء الأمور قبل التسجيل.</p>
+            <a href="#contact" class="contact-link">
+              <span data-i18n="faq_more">لديك سؤال آخر؟ تواصل معي</span>
+              <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </aside>
+
+          <div class="faq-list reveal" data-delay="2">
+            <details class="faq-item">
+              <summary data-i18n="faq_q1">هل الحصص أونلاين أم حضورية؟</summary>
+              <div class="faq-body" data-i18n="faq_a1">معظم الحصص أونلاين عبر منصة Zoom مع سبورة رقمية تفاعلية. للحضوري داخل الرياض، تتوفر فترات محدودة بتكلفة إضافية حسب الموقع.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q2">ما المنصة المستخدمة في الحصص الأونلاين؟</summary>
+              <div class="faq-body" data-i18n="faq_a2">Zoom للحصة المباشرة، ومنصة خاصة لمتابعة الواجبات والتقارير. الطالب يستلم رابط ثابت ولا يحتاج تحميل أي برنامج معقّد.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q3">كيف تتم عملية الدفع؟</summary>
+              <div class="faq-body" data-i18n="faq_a3">الدفع شهري عبر بطاقة مدى، فيزا، آبل باي، أو STC Pay. تُصدر فاتورة ضريبية رسمية بعد كل عملية، ولا يوجد التزام طويل المدى.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q4">هل يمكنني تجربة حصة قبل الاشتراك؟</summary>
+              <div class="faq-body" data-i18n="faq_a4">نعم، الحصة الأولى تشخيصية بـ 30 دقيقة ومجانية تماماً. هدفها تقييم المستوى ومناقشة الخطة، وبعدها تقرّر إن كنت ترغب بالمتابعة.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q5">ماذا لو فاتت الطالب حصة؟</summary>
+              <div class="faq-body" data-i18n="faq_a5">يمكن تأجيل الحصة قبل موعدها بـ 12 ساعة على الأقل، وتُعاد جدولتها في نفس الأسبوع. الحصص الفائتة بدون إشعار لا تُعوّض.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q6">هل تقدّم ضمان استرداد؟</summary>
+              <div class="faq-body" data-i18n="faq_a6">باقة Premium تشمل ضمان استرداد كامل خلال أول 14 يوماً إذا لم تكن راضياً عن المنهجية أو الأسلوب — بدون أسئلة أو شروط مخفية.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q7">ما الفئات العمرية التي تدرّسها؟</summary>
+              <div class="faq-body" data-i18n="faq_a7">من الصف الرابع الابتدائي حتى السنة الأولى الجامعية في الرياضيات، ومن أي مستوى مبتدئ حتى التحضير لاختبارات IELTS وTOEFL في الإنجليزية.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q8">كيف تتواصل مع ولي الأمر؟</summary>
+              <div class="faq-body" data-i18n="faq_a8">تقرير مكتوب أسبوعياً يصل عبر الواتساب، ومحادثة هاتفية شهرية لمناقشة التقدم. ولي الأمر يستطيع طلب لقاء إضافي متى احتاج.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q9">هل توفّر مواد تعليمية إضافية؟</summary>
+              <div class="faq-body" data-i18n="faq_a9">نعم، مكتبة موارد رقمية تشمل ملخصات، أوراق عمل، فيديوهات شرح قصيرة، وبنوك أسئلة سابقة — كلها ضمن باقات Pro وPremium.</div>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq_q10">هل يمكن تغيير الباقة لاحقاً؟</summary>
+              <div class="faq-body" data-i18n="faq_a10">بكل تأكيد. يمكنك الترقية أو التخفيض في أي وقت قبل بداية الشهر التالي، والفارق يُحتسب على الفاتورة القادمة.</div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CTA BANNER
+         ============================================ -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-card reveal">
+          <span class="eyebrow" style="background:rgba(245,185,98,0.18);color:var(--accent-400);border-color:rgba(245,185,98,0.3);" data-i18n="cta_eyebrow">ابدأ اليوم</span>
+          <h2 class="h1" style="margin-top:16px;" data-i18n="cta_title">جاهز لرحلة تعليمية مختلفة؟</h2>
+          <p data-i18n="cta_subtitle">احجز حصتك التشخيصية المجانية الآن — 30 دقيقة كافية لتعرف الفرق.</p>
+          <div class="cta-actions">
+            <a href="#contact" class="btn btn-on-dark btn-lg">
+              <span data-i18n="cta_book_btn">احجز حصة مجانية</span>
+              <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="https://wa.me/966500000000" class="btn btn-wa btn-lg" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              <span data-i18n="cta_wa_btn">تواصل واتساب</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT
+         ============================================ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow reveal" data-i18n="contact_eyebrow">تواصل</span>
+          <h2 class="h1 reveal" data-delay="1" data-i18n="contact_title">احجز حصة مجانية أو اطرح سؤالاً</h2>
+          <p class="lead reveal" data-delay="2" data-i18n="contact_subtitle">أردّ على الرسائل خلال 5 دقائق في أوقات العمل، أو في الصباح الباكر إذا أرسلتَ ليلاً.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row two">
+              <div class="field">
+                <label for="name" data-i18n="form_name">الاسم الكامل</label>
+                <input type="text" id="name" name="name" required data-i18n-attr="placeholder" data-i18n="form_name_ph" placeholder="مثال: محمد العتيبي">
+                <span class="err" data-i18n="err_required">هذا الحقل مطلوب</span>
+              </div>
+              <div class="field">
+                <label for="phone" data-i18n="form_phone">رقم الجوال</label>
+                <input type="tel" id="phone" name="phone" required pattern="^(05\d{8}|\+9665\d{8})$" data-i18n-attr="placeholder" data-i18n="form_phone_ph" placeholder="05XXXXXXXX">
+                <span class="err" data-i18n="err_phone">أدخل رقم جوال سعودي صحيح</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="form_email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" required data-i18n-attr="placeholder" data-i18n="form_email_ph" placeholder="name@example.com">
+              <span class="err" data-i18n="err_email">أدخل بريداً إلكترونياً صحيحاً</span>
+            </div>
+            <div class="form-row two">
+              <div class="field">
+                <label for="subject" data-i18n="form_subject">المادة</label>
+                <select id="subject" name="subject" required>
+                  <option value="" data-i18n="form_select">— اختر —</option>
+                  <option value="math" data-i18n="form_math">الرياضيات</option>
+                  <option value="english" data-i18n="form_english">الإنجليزية</option>
+                  <option value="both" data-i18n="form_both">المادتان</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="grade" data-i18n="form_grade">المرحلة الدراسية</label>
+                <select id="grade" name="grade" required>
+                  <option value="" data-i18n="form_select">— اختر —</option>
+                  <option data-i18n="grade_primary">ابتدائي</option>
+                  <option data-i18n="grade_middle">متوسط</option>
+                  <option data-i18n="grade_high">ثانوي</option>
+                  <option data-i18n="grade_uni">جامعي</option>
+                  <option data-i18n="grade_ielts">تحضير IELTS / TOEFL</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message" data-i18n="form_message">رسالتك</label>
+              <textarea id="message" name="message" rows="4" data-i18n-attr="placeholder" data-i18n="form_message_ph" placeholder="أخبرني عن وضع الطالب الحالي والأهداف..."></textarea>
+            </div>
+            <label class="consent">
+              <input type="checkbox" id="consent" required>
+              <span data-i18n="form_consent">أوافق على معالجة بياناتي للرد على هذا الطلب فقط.</span>
+            </label>
+            <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" style="width:100%;margin-top:8px;">
+              <span data-i18n="form_submit">أرسل الطلب</span>
+              <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+
+          <div class="contact-info reveal" data-delay="2">
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div>
+                <div class="info-label">WhatsApp</div>
+                <a href="https://wa.me/966500000000" class="info-value" target="_blank" rel="noopener">+966 50 000 0000</a>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="info-label" data-i18n="info_email">البريد</div>
+                <a href="mailto:hello@khalid-tutor.com" class="info-value">hello@khalid-tutor.com</a>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="info-label" data-i18n="info_location">الموقع</div>
+                <div class="info-value" data-i18n="info_city">الرياض، المملكة العربية السعودية</div>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="info-label" data-i18n="info_hours">ساعات العمل</div>
+                <div class="info-value" data-i18n="info_hours_val">السبت – الخميس · 3 م – 10 م</div>
+              </div>
+            </div>
+            <div>
+              <div class="info-label" style="margin-bottom:8px;" data-i18n="info_social">حساباتي</div>
+              <div class="socials">
+                <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg></a>
+                <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand"><span class="brand-mark">K</span><span data-i18n="brand">أ. خالد العمري</span></a>
+          <p class="footer-about" data-i18n="footer_about">دروس خصوصية في الرياضيات والإنجليزية لطلاب المرحلتين المتوسطة والثانوية والمتقدمين لاختبارات IELTS وTOEFL.</p>
+          <div class="socials">
+            <a href="#" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer_links">روابط سريعة</h4>
+          <ul>
+            <li><a href="#about" data-i18n="nav_about">عنّي</a></li>
+            <li><a href="#subjects" data-i18n="nav_subjects">المواد</a></li>
+            <li><a href="#method" data-i18n="nav_method">المنهجية</a></li>
+            <li><a href="#testimonials" data-i18n="nav_reviews">الآراء</a></li>
+            <li><a href="#faq" data-i18n="nav_faq">الأسئلة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="nav_pricing">الباقات</h4>
+          <ul>
+            <li><a href="#pricing" data-i18n="plan_1_name">الباقة الأساسية</a></li>
+            <li><a href="#pricing" data-i18n="plan_2_name">الباقة المتقدمة</a></li>
+            <li><a href="#pricing" data-i18n="plan_3_name">الباقة الذهبية</a></li>
+            <li><a href="#contact" data-i18n="footer_free">حصة تجريبية مجانية</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_newsletter">نصائح تعليمية أسبوعية</h4>
+          <p style="font-size:0.88rem;color:rgba(255,255,255,0.55);line-height:1.65;" data-i18n="footer_newsletter_desc">رسالة قصيرة كل أسبوع تحتوي على نصيحة عملية لتحسين أداء الطالب.</p>
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <input type="email" required data-i18n-attr="placeholder" data-i18n="footer_newsletter_ph" placeholder="بريدك الإلكتروني" aria-label="Email">
+            <button type="submit" data-i18n="footer_newsletter_btn">اشترك</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> <span data-i18n="footer_rights">خالد العمري. جميع الحقوق محفوظة.</span></span>
+        <span>
+          <a href="#" data-i18n="footer_terms">الشروط</a> ·
+          <a href="#" data-i18n="footer_privacy">الخصوصية</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating buttons -->
+  <a href="https://wa.me/966500000000" class="wa-fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <!-- Video Modal -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true">
+    <div class="modal-body">
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <iframe id="videoFrame" width="100%" height="100%" src="" title="Intro video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toastMsg"></span>
+  </div>
+
+  <script>
+    /* ============================================
+       TRANSLATIONS
+       ============================================ */
+    const translations = {
+      ar: {
+        page_title: "أ. خالد العمري | دروس خصوصية في الرياضيات والإنجليزية",
+        meta_description: "دروس خصوصية في الرياضيات واللغة الإنجليزية - أ. خالد العمري | معلم معتمد بخبرة 12 سنة، +500 طالب تخرّج بنجاح.",
+        brand: "أ. خالد العمري",
+        nav_about: "عنّي", nav_subjects: "المواد", nav_method: "المنهجية",
+        nav_pricing: "الباقات", nav_reviews: "الآراء", nav_faq: "الأسئلة", nav_contact: "تواصل",
+        cta_book: "احجز حصة مجانية",
+        // Hero
+        hero_eyebrow: "معلم معتمد · خبرة 12 سنة",
+        hero_title_1: "نتائج حقيقية في",
+        hero_title_2: "الرياضيات والإنجليزية",
+        hero_subtitle: "أُساعد طلاب المرحلتين المتوسطة والثانوية على فهم المادة من جذورها، لا حفظها مؤقتاً. خطة دراسية مخصّصة لكل طالب، حصص تفاعلية، ومتابعة أسبوعية تظهر في درجاته.",
+        hero_cta_primary: "ابدأ رحلتك التعليمية",
+        hero_cta_secondary: "شاهد فيديو تعريفي",
+        trust_students: "+500 طالب",
+        trust_rating: "4.9/5 تقييم",
+        trust_guarantee: "ضمان استرداد",
+        fc_success: "نسبة تحسن",
+        fc_live_title: "حصة مباشرة الآن",
+        fc_live_sub: "رياضيات · ثانوي",
+        fc_cert: "معتمد رسمياً",
+        // Logos
+        logos_title: "طلابي ينتمون إلى أكثر من 40 مدرسة في المملكة",
+        // About
+        about_eyebrow: "عن المعلم",
+        about_title: "تعرّف على معلمك",
+        about_p1: "اسمي خالد العمري، أُدرّس الرياضيات والإنجليزية منذ عام 2014. تخرّجت بدرجة الماجستير في المناهج وطرق التدريس من جامعة الملك سعود، وأكملت شهادة TEFL لتدريس الإنجليزية كلغة ثانية. ما أقدّمه ليس مراجعة سريعة قبل الاختبار — بل بناء أساس متين يجعل الطالب قادراً على حل مسائل لم يرَها من قبل.",
+        about_p2: "عملت مع طلاب من المرحلة المتوسطة إلى المستوى الجامعي، ومع المتقدمين لاختبارات IELTS وTOEFL. منهجي بسيط: أفهم أين يقف الطالب الآن، أحدد بدقة أين يجب أن يصل، ثم نسلك معاً أقصر طريق بينهما — مع الكثير من التدريب الفعلي والقليل من النظريات الجافة.",
+        qual_1: "ماجستير في المناهج وطرق التدريس — جامعة الملك سعود",
+        qual_2: "شهادة TEFL معتمدة لتدريس الإنجليزية",
+        qual_3: "+12 سنة خبرة عملية في التدريس المباشر والأونلاين",
+        qual_4: "+500 طالب تخرّج بنجاح إلى المرحلة الجامعية",
+        qual_5: "معتمد من هيئة تقويم التعليم والتدريب",
+        quote_text: '"لا يوجد طالب ضعيف في الرياضيات — يوجد طالب لم يجد بعد من يشرح له المفهوم بالطريقة التي تناسبه."',
+        quote_cite: "— خالد العمري",
+        stat_students: "طالب", stat_years: "سنة خبرة", stat_success: "نسبة نجاح", stat_rating: "تقييم",
+        // Subjects
+        subjects_eyebrow: "المواد",
+        subjects_title: "المواد التي أُدرّسها",
+        subjects_subtitle: "تخصص في مادتين فقط — لأنّ الإتقان يحتاج تركيزاً، لا تشتّتاً.",
+        subj_math_title: "الرياضيات",
+        subj_math_desc: "من الأساسيات في الكسور والمعادلات وصولاً إلى التفاضل والتكامل والاحتمالات.",
+        subj_eng_title: "اللغة الإنجليزية",
+        subj_eng_desc: "من المحادثة اليومية وقواعد اللغة إلى التحضير لاختبارات IELTS وTOEFL الرسمية.",
+        tag_algebra: "الجبر", tag_geometry: "الهندسة", tag_stats: "الإحصاء",
+        tag_trig: "حساب المثلثات", tag_calc: "التفاضل", tag_calc2: "التكامل",
+        tag_speaking: "المحادثة", tag_grammar: "القواعد", tag_writing: "الكتابة", tag_reading: "القراءة",
+        level_primary: "ابتدائي", level_high: "ثانوي", level_uni: "جامعي",
+        level_beginner: "مبتدئ", level_advanced: "متقدم", level_intl: "اختبارات دولية",
+        subj_more: "اعرف المزيد",
+        // Method
+        method_eyebrow: "المنهجية",
+        method_title: "كيف أعمل مع كل طالب",
+        method_subtitle: "أربع مراحل واضحة، نتيجتها خطة لا تترك مكاناً للتخمين أو الارتجال.",
+        step_1_title: "التقييم المبدئي",
+        step_1_desc: "اختبار تشخيصي مدته 30 دقيقة لتحديد المستوى الحقيقي، الفجوات المعرفية، ونمط التعلّم الأنسب للطالب.",
+        step_2_title: "الخطة المخصّصة",
+        step_2_desc: "خطة مكتوبة تحدد الأهداف الأسبوعية، الموارد المطلوبة، ومحطّات القياس — يطّلع عليها الطالب وولي الأمر.",
+        step_3_title: "التنفيذ التفاعلي",
+        step_3_desc: "حصص حيّة عبر سبورة رقمية، أمثلة من واقع المنهج، وتطبيق فوري في نفس الحصة — لا واجبات مؤجّلة بلا متابعة.",
+        step_4_title: "المتابعة والقياس",
+        step_4_desc: "تقرير دوري بالأرقام: الحضور، الواجبات، نتائج الاختبارات القصيرة، ومحادثة شهرية مع ولي الأمر.",
+        // Pricing
+        pricing_eyebrow: "الباقات",
+        pricing_title: "اختر الباقة المناسبة لك",
+        pricing_subtitle: "أسعار شفافة، بدون رسوم خفية، وبإمكانك إلغاء الاشتراك متى شئت.",
+        billing_monthly: "شهري", billing_yearly: "سنوي", billing_discount: "خصم 15%",
+        currency: "ر.س", per_month: "/ شهرياً",
+        plan_popular: "الأكثر طلباً",
+        plan_1_name: "الباقة الأساسية",
+        plan_1_tagline: "مثالية للبدء وقياس النتائج خلال شهر.",
+        plan_1_f1: "8 حصص شهرياً (حصتان أسبوعياً)",
+        plan_1_f2: "مدة الحصة 60 دقيقة",
+        plan_1_f3: "مادة واحدة (رياضيات أو إنجليزي)",
+        plan_1_f4: "واجبات وتدريبات أسبوعية",
+        plan_1_f5: "تقرير أداء شهري",
+        plan_1_f6: "دعم سريع عبر الواتساب",
+        plan_2_name: "الباقة المتقدمة",
+        plan_2_tagline: "للطلاب الجادّين في تحسين معدّلهم بشكل ملموس.",
+        plan_2_f1: "12 حصة شهرياً (3 حصص أسبوعياً)",
+        plan_2_f2: "مدة الحصة 75 دقيقة",
+        plan_2_f3: "المادتان معاً (رياضيات + إنجليزي)",
+        plan_2_f4: "خطة دراسية مكتوبة ومخصّصة",
+        plan_2_f5: "اختبار قصير أسبوعياً",
+        plan_2_f6: "تقارير مفصّلة كل أسبوع",
+        plan_2_f7: "دعم واتساب طوال الأسبوع",
+        plan_2_f8: "مكتبة موارد تعليمية",
+        plan_3_name: "الباقة الذهبية",
+        plan_3_tagline: "تجربة تعليمية كاملة بأولوية وضمان نتائج.",
+        plan_3_f1: "16 حصة شهرياً (4 حصص أسبوعياً)",
+        plan_3_f2: "مدة الحصة 90 دقيقة",
+        plan_3_f3: "المادتان + مراجعات مكثفة",
+        plan_3_f4: "تحضير للاختبارات النهائية",
+        plan_3_f5: "جلسة شهرية مع ولي الأمر",
+        plan_3_f6: "مكتبة موارد حصرية",
+        plan_3_f7: "أولوية في الحجز وإعادة الجدولة",
+        plan_3_f8: "ضمان استرداد 100% خلال أسبوعين",
+        plan_cta_start: "ابدأ الآن",
+        plan_cta_subscribe: "اشترك الآن",
+        plan_cta_get: "احصل عليها",
+        payment_methods_label: "نقبل الدفع عبر:",
+        payment_secure: "دفع آمن عبر بوابات معتمدة",
+        // Stats
+        stats_eyebrow: "النتائج",
+        stats_title: "أرقام تتحدث عن نفسها",
+        stats_subtitle: "حصاد 12 سنة من التدريس المنتظم — لا مبالغات تسويقية، فقط ما يمكن إثباته.",
+        stat_card_1: "طالب درّبتُه شخصياً",
+        stat_card_2: "سجّلوا تحسناً ملموساً",
+        stat_card_3: "متوسط تقييم الطلاب",
+        stat_card_4: "ساعة تدريس فعلية",
+        // Testimonials
+        t_eyebrow: "آراء الطلاب",
+        t_title: "ماذا يقول طلابي وأولياء أمورهم",
+        t_subtitle: "شهادات حقيقية من عائلات سعودية مرّت معي خلال السنوات الماضية.",
+        testimonial_1: "ابني كان يعاني من الرياضيات لمدة سنتين، ودرجاته تحت 60. بعد ثلاثة أشهر مع الأستاذ خالد، رفع معدّله في الفصل الأخير إلى 88. الفرق ليس في الدرجة فقط — أصبح يحبّ المادة ويسأل من نفسه. ما لاحظتُه أن الأستاذ يربط الدرس بشيء يهتم به الطفل، فيركّز بطريقة لم أرَها مع معلم آخر.",
+        testimonial_1_name: "أم عبدالعزيز",
+        testimonial_1_role: "ولية أمر طالب — صف ثاني متوسط",
+        testimonial_2: "قدّمت IELTS وحصلت على 7.5 بعد ثلاثة أشهر فقط من التحضير معه. ركّز على Speaking وWriting بطريقة عمليّة جداً.",
+        testimonial_2_name: "ريان السبيعي",
+        testimonial_2_role: "طالب جامعي — هندسة",
+        testimonial_3: "ما أعجبني هو الالتزام بالخطة وعدم إلغاء الحصص فجأة. التقارير الأسبوعية تخليني أعرف وين بنتي بالضبط وما المطلوب منها. الأسعار معقولة جداً مقابل الجودة.",
+        testimonial_3_name: "فهد الزهراني",
+        testimonial_3_role: "ولي أمر طالبة — أول ثانوي",
+        testimonial_4: "صبر الأستاذ خالد على ابني خلال الأشهر الأولى كان نقطة التحول. كان يكره الإنجليزي، الآن يقرأ روايات قصيرة بمفرده ويناقشها معي. هذه نتيجة لم أتخيّلها.",
+        testimonial_4_name: "منيرة القحطاني",
+        testimonial_4_role: "ولية أمر طالب — خامس ابتدائي",
+        testimonial_5: "شرحه للتفاضل والتكامل غيّر علاقتي بالمادة. كنت أحفظ، الآن أفهم. وصلت تخصصي الجامعي بثقة.",
+        testimonial_5_name: "عبدالله الدوسري",
+        testimonial_5_role: "خرّيج ثانوية عامة — مسار علمي",
+        testimonial_video_caption: "قصة سارة وكيف انتقلت من معدل 70% إلى 96% في الرياضيات خلال فصل دراسي واحد.",
+        testimonial_video_name: "سارة العتيبي",
+        testimonial_video_role: "طالبة ثالث ثانوي",
+        // FAQ
+        faq_eyebrow: "الأسئلة الشائعة",
+        faq_title: "إجابات على ما يدور في ذهنك",
+        faq_subtitle: "جمعتُ أكثر عشرة أسئلة يطرحها أولياء الأمور قبل التسجيل.",
+        faq_more: "لديك سؤال آخر؟ تواصل معي",
+        faq_q1: "هل الحصص أونلاين أم حضورية؟",
+        faq_a1: "معظم الحصص أونلاين عبر منصة Zoom مع سبورة رقمية تفاعلية. للحضوري داخل الرياض، تتوفر فترات محدودة بتكلفة إضافية حسب الموقع.",
+        faq_q2: "ما المنصة المستخدمة في الحصص الأونلاين؟",
+        faq_a2: "Zoom للحصة المباشرة، ومنصة خاصة لمتابعة الواجبات والتقارير. الطالب يستلم رابط ثابت ولا يحتاج تحميل أي برنامج معقّد.",
+        faq_q3: "كيف تتم عملية الدفع؟",
+        faq_a3: "الدفع شهري عبر بطاقة مدى، فيزا، آبل باي، أو STC Pay. تُصدر فاتورة ضريبية رسمية بعد كل عملية، ولا يوجد التزام طويل المدى.",
+        faq_q4: "هل يمكنني تجربة حصة قبل الاشتراك؟",
+        faq_a4: "نعم، الحصة الأولى تشخيصية بـ 30 دقيقة ومجانية تماماً. هدفها تقييم المستوى ومناقشة الخطة، وبعدها تقرّر إن كنت ترغب بالمتابعة.",
+        faq_q5: "ماذا لو فاتت الطالب حصة؟",
+        faq_a5: "يمكن تأجيل الحصة قبل موعدها بـ 12 ساعة على الأقل، وتُعاد جدولتها في نفس الأسبوع. الحصص الفائتة بدون إشعار لا تُعوّض.",
+        faq_q6: "هل تقدّم ضمان استرداد؟",
+        faq_a6: "باقة Premium تشمل ضمان استرداد كامل خلال أول 14 يوماً إذا لم تكن راضياً عن المنهجية أو الأسلوب — بدون أسئلة أو شروط مخفية.",
+        faq_q7: "ما الفئات العمرية التي تدرّسها؟",
+        faq_a7: "من الصف الرابع الابتدائي حتى السنة الأولى الجامعية في الرياضيات، ومن أي مستوى مبتدئ حتى التحضير لاختبارات IELTS وTOEFL في الإنجليزية.",
+        faq_q8: "كيف تتواصل مع ولي الأمر؟",
+        faq_a8: "تقرير مكتوب أسبوعياً يصل عبر الواتساب، ومحادثة هاتفية شهرية لمناقشة التقدم. ولي الأمر يستطيع طلب لقاء إضافي متى احتاج.",
+        faq_q9: "هل توفّر مواد تعليمية إضافية؟",
+        faq_a9: "نعم، مكتبة موارد رقمية تشمل ملخصات، أوراق عمل، فيديوهات شرح قصيرة، وبنوك أسئلة سابقة — كلها ضمن باقات Pro وPremium.",
+        faq_q10: "هل يمكن تغيير الباقة لاحقاً؟",
+        faq_a10: "بكل تأكيد. يمكنك الترقية أو التخفيض في أي وقت قبل بداية الشهر التالي، والفارق يُحتسب على الفاتورة القادمة.",
+        // CTA
+        cta_eyebrow: "ابدأ اليوم",
+        cta_title: "جاهز لرحلة تعليمية مختلفة؟",
+        cta_subtitle: "احجز حصتك التشخيصية المجانية الآن — 30 دقيقة كافية لتعرف الفرق.",
+        cta_book_btn: "احجز حصة مجانية",
+        cta_wa_btn: "تواصل واتساب",
+        // Contact
+        contact_eyebrow: "تواصل",
+        contact_title: "احجز حصة مجانية أو اطرح سؤالاً",
+        contact_subtitle: "أردّ على الرسائل خلال 5 دقائق في أوقات العمل، أو في الصباح الباكر إذا أرسلتَ ليلاً.",
+        form_name: "الاسم الكامل", form_name_ph: "مثال: محمد العتيبي",
+        form_phone: "رقم الجوال", form_phone_ph: "05XXXXXXXX",
+        form_email: "البريد الإلكتروني", form_email_ph: "name@example.com",
+        form_subject: "المادة", form_grade: "المرحلة الدراسية",
+        form_select: "— اختر —",
+        form_math: "الرياضيات", form_english: "الإنجليزية", form_both: "المادتان",
+        grade_primary: "ابتدائي", grade_middle: "متوسط", grade_high: "ثانوي",
+        grade_uni: "جامعي", grade_ielts: "تحضير IELTS / TOEFL",
+        form_message: "رسالتك", form_message_ph: "أخبرني عن وضع الطالب الحالي والأهداف...",
+        form_consent: "أوافق على معالجة بياناتي للرد على هذا الطلب فقط.",
+        form_submit: "أرسل الطلب",
+        err_required: "هذا الحقل مطلوب",
+        err_phone: "أدخل رقم جوال سعودي صحيح",
+        err_email: "أدخل بريداً إلكترونياً صحيحاً",
+        info_email: "البريد", info_location: "الموقع",
+        info_city: "الرياض، المملكة العربية السعودية",
+        info_hours: "ساعات العمل",
+        info_hours_val: "السبت – الخميس · 3 م – 10 م",
+        info_social: "حساباتي",
+        toast_success: "تمّ إرسال طلبك، سأتواصل معك قريباً.",
+        toast_newsletter: "تمّ الاشتراك في النشرة بنجاح.",
+        // Footer
+        footer_about: "دروس خصوصية في الرياضيات والإنجليزية لطلاب المرحلتين المتوسطة والثانوية والمتقدمين لاختبارات IELTS وTOEFL.",
+        footer_links: "روابط سريعة",
+        footer_free: "حصة تجريبية مجانية",
+        footer_newsletter: "نصائح تعليمية أسبوعية",
+        footer_newsletter_desc: "رسالة قصيرة كل أسبوع تحتوي على نصيحة عملية لتحسين أداء الطالب.",
+        footer_newsletter_ph: "بريدك الإلكتروني",
+        footer_newsletter_btn: "اشترك",
+        footer_rights: "خالد العمري. جميع الحقوق محفوظة.",
+        footer_terms: "الشروط", footer_privacy: "الخصوصية"
+      },
+      en: {
+        page_title: "Mr. Khalid Al-Omari | Private Math & English Tutor",
+        meta_description: "Private Math and English tutoring by Khalid Al-Omari — certified educator with 12+ years experience and 500+ graduated students.",
+        brand: "Mr. Khalid Al-Omari",
+        nav_about: "About", nav_subjects: "Subjects", nav_method: "Method",
+        nav_pricing: "Pricing", nav_reviews: "Reviews", nav_faq: "FAQ", nav_contact: "Contact",
+        cta_book: "Book a Free Trial",
+        hero_eyebrow: "Certified Educator · 12 Years Experience",
+        hero_title_1: "Real Results in",
+        hero_title_2: "Math & English",
+        hero_subtitle: "I help middle and high school students truly understand the material — not just memorize it for the test. Personalized study plans, interactive sessions, and weekly tracking that shows up in their grades.",
+        hero_cta_primary: "Start Your Journey",
+        hero_cta_secondary: "Watch Intro Video",
+        trust_students: "+500 students",
+        trust_rating: "4.9/5 rating",
+        trust_guarantee: "Money-back guarantee",
+        fc_success: "improvement rate",
+        fc_live_title: "Live session in progress",
+        fc_live_sub: "Math · High School",
+        fc_cert: "Officially certified",
+        logos_title: "Students from 40+ schools across the Kingdom",
+        about_eyebrow: "About the Tutor",
+        about_title: "Meet your teacher",
+        about_p1: "I'm Khalid Al-Omari, teaching Math and English since 2014. I hold a Master's degree in Curriculum and Teaching Methods from King Saud University, plus a TEFL certificate for teaching English as a second language. What I offer isn't a last-minute exam review — it's building the kind of foundation that lets a student solve problems they've never seen before.",
+        about_p2: "I've worked with students from middle school all the way to first-year university, and with candidates preparing for IELTS and TOEFL. My approach is simple: understand where the student stands today, define exactly where they need to be, and walk the shortest path between those two points — with plenty of real practice and very little dry theory.",
+        qual_1: "Master's in Curriculum & Teaching Methods — King Saud University",
+        qual_2: "Certified TEFL instructor",
+        qual_3: "12+ years of in-person and online teaching",
+        qual_4: "500+ students successfully transitioned to university",
+        qual_5: "Accredited by the Education & Training Evaluation Commission",
+        quote_text: '"There is no student who is bad at math — only a student who hasn\'t yet met someone who can explain the concept in a way that fits their mind."',
+        quote_cite: "— Khalid Al-Omari",
+        stat_students: "students", stat_years: "years experience",
+        stat_success: "success rate", stat_rating: "rating",
+        subjects_eyebrow: "Subjects",
+        subjects_title: "What I teach",
+        subjects_subtitle: "Two subjects only — because mastery needs focus, not fragmentation.",
+        subj_math_title: "Mathematics",
+        subj_math_desc: "From fractions and equations all the way through calculus and probability.",
+        subj_eng_title: "English Language",
+        subj_eng_desc: "From everyday conversation and grammar to full IELTS and TOEFL preparation.",
+        tag_algebra: "Algebra", tag_geometry: "Geometry", tag_stats: "Statistics",
+        tag_trig: "Trigonometry", tag_calc: "Calculus", tag_calc2: "Integration",
+        tag_speaking: "Speaking", tag_grammar: "Grammar", tag_writing: "Writing", tag_reading: "Reading",
+        level_primary: "Primary", level_high: "High School", level_uni: "University",
+        level_beginner: "Beginner", level_advanced: "Advanced", level_intl: "Intl. Exams",
+        subj_more: "Learn more",
+        method_eyebrow: "Methodology",
+        method_title: "How I work with every student",
+        method_subtitle: "Four clear phases that leave no room for guesswork or improvisation.",
+        step_1_title: "Diagnostic Assessment",
+        step_1_desc: "A 30-minute diagnostic test to map the actual level, knowledge gaps, and the learning style that fits best.",
+        step_2_title: "Custom Study Plan",
+        step_2_desc: "A written plan with weekly targets, required resources, and clear checkpoints — shared with both student and parent.",
+        step_3_title: "Interactive Sessions",
+        step_3_desc: "Live classes on a digital whiteboard, examples drawn from the actual curriculum, and immediate practice — not homework dumped without follow-through.",
+        step_4_title: "Tracking & Measurement",
+        step_4_desc: "Regular reports with hard numbers: attendance, homework, quiz scores, plus a monthly parent call.",
+        pricing_eyebrow: "Pricing",
+        pricing_title: "Choose the plan that fits you",
+        pricing_subtitle: "Transparent pricing, no hidden fees, and you can cancel any time.",
+        billing_monthly: "Monthly", billing_yearly: "Yearly", billing_discount: "Save 15%",
+        currency: "SAR", per_month: "/ month",
+        plan_popular: "Most Popular",
+        plan_1_name: "Starter",
+        plan_1_tagline: "Ideal for getting started and measuring results within a month.",
+        plan_1_f1: "8 sessions / month (2 per week)",
+        plan_1_f2: "60-minute sessions",
+        plan_1_f3: "Single subject (Math or English)",
+        plan_1_f4: "Weekly homework & drills",
+        plan_1_f5: "Monthly performance report",
+        plan_1_f6: "Quick WhatsApp support",
+        plan_2_name: "Pro",
+        plan_2_tagline: "For serious students aiming at measurable grade improvement.",
+        plan_2_f1: "12 sessions / month (3 per week)",
+        plan_2_f2: "75-minute sessions",
+        plan_2_f3: "Both subjects (Math + English)",
+        plan_2_f4: "Written, personalized study plan",
+        plan_2_f5: "Weekly mini-tests",
+        plan_2_f6: "Detailed weekly reports",
+        plan_2_f7: "WhatsApp support 7 days a week",
+        plan_2_f8: "Learning resource library",
+        plan_3_name: "Premium",
+        plan_3_tagline: "A complete experience with priority access and a results guarantee.",
+        plan_3_f1: "16 sessions / month (4 per week)",
+        plan_3_f2: "90-minute sessions",
+        plan_3_f3: "Both subjects + intensive revisions",
+        plan_3_f4: "Final-exam preparation",
+        plan_3_f5: "Monthly session with parent",
+        plan_3_f6: "Exclusive resource library",
+        plan_3_f7: "Priority booking & rescheduling",
+        plan_3_f8: "100% refund within first 14 days",
+        plan_cta_start: "Get Started",
+        plan_cta_subscribe: "Subscribe Now",
+        plan_cta_get: "Get Premium",
+        payment_methods_label: "We accept:",
+        payment_secure: "Secure checkout via certified gateways",
+        stats_eyebrow: "Results",
+        stats_title: "Numbers that speak for themselves",
+        stats_subtitle: "12 years of consistent teaching — no marketing fluff, only what can be proven.",
+        stat_card_1: "students personally taught",
+        stat_card_2: "showed measurable improvement",
+        stat_card_3: "average student rating",
+        stat_card_4: "hours of actual teaching",
+        t_eyebrow: "Testimonials",
+        t_title: "What my students and parents say",
+        t_subtitle: "Real testimonials from Saudi families I've worked with over the past years.",
+        testimonial_1: "My son struggled with math for two years, scoring below 60. After three months with Mr. Khalid, his last-semester average jumped to 88. The difference isn't just the grade — he actually enjoys the subject and asks questions on his own. I noticed Mr. Khalid links each lesson to something the child cares about, so he focuses in a way I hadn't seen with other teachers.",
+        testimonial_1_name: "Umm Abdulaziz",
+        testimonial_1_role: "Parent of a Grade 8 student",
+        testimonial_2: "I took the IELTS and scored 7.5 after just three months preparing with him. He focused on Speaking and Writing in a very practical way.",
+        testimonial_2_name: "Rayan Al-Subaie",
+        testimonial_2_role: "University Student — Engineering",
+        testimonial_3: "What I appreciated most is the commitment to the plan and no sudden cancellations. The weekly reports tell me exactly where my daughter stands and what's expected from her. The pricing is very fair for the quality.",
+        testimonial_3_name: "Fahd Al-Zahrani",
+        testimonial_3_role: "Parent of a Grade 10 student",
+        testimonial_4: "Mr. Khalid's patience with my son during the first few months was the turning point. He used to hate English; now he reads short novels on his own and discusses them with me. I never imagined this result.",
+        testimonial_4_name: "Munirah Al-Qahtani",
+        testimonial_4_role: "Parent of a Grade 5 student",
+        testimonial_5: "His way of explaining calculus changed my relationship with the subject. I used to memorize; now I understand. I started my university major with real confidence.",
+        testimonial_5_name: "Abdullah Al-Dosari",
+        testimonial_5_role: "High School Graduate — Science Track",
+        testimonial_video_caption: "Sara's story and how she went from 70% to 96% in math within one semester.",
+        testimonial_video_name: "Sara Al-Otaibi",
+        testimonial_video_role: "Grade 12 student",
+        faq_eyebrow: "FAQ",
+        faq_title: "Answers to what's on your mind",
+        faq_subtitle: "The ten questions parents ask most often before signing up.",
+        faq_more: "Got another question? Get in touch",
+        faq_q1: "Are sessions online or in person?",
+        faq_a1: "Most sessions run online via Zoom with an interactive digital whiteboard. In-person sessions inside Riyadh are available on a limited basis with an additional fee depending on location.",
+        faq_q2: "Which platform do you use for online sessions?",
+        faq_a2: "Zoom for the live session, plus a separate platform to track homework and reports. The student gets a fixed link — no complicated downloads.",
+        faq_q3: "How does payment work?",
+        faq_a3: "Monthly via Mada, Visa, Apple Pay, or STC Pay. You receive a formal tax invoice after each payment, and there's no long-term commitment.",
+        faq_q4: "Can I try a session before subscribing?",
+        faq_a4: "Yes — the first 30-minute diagnostic session is completely free. Its purpose is to assess the level and discuss the plan, then you decide whether to continue.",
+        faq_q5: "What if the student misses a session?",
+        faq_a5: "Sessions can be postponed at least 12 hours in advance and rescheduled within the same week. Missed sessions with no notice are not made up.",
+        faq_q6: "Do you offer a refund guarantee?",
+        faq_a6: "The Premium plan includes a full refund within the first 14 days if you're not satisfied with the methodology or approach — no questions asked, no hidden conditions.",
+        faq_q7: "What ages do you teach?",
+        faq_a7: "From Grade 4 through first-year university for Math, and from any beginner level through IELTS / TOEFL preparation for English.",
+        faq_q8: "How do you communicate with parents?",
+        faq_a8: "A written weekly report sent via WhatsApp, plus a monthly phone call to discuss progress. Parents can request an additional meeting whenever needed.",
+        faq_q9: "Do you provide extra learning materials?",
+        faq_a9: "Yes — a digital library with summaries, worksheets, short explainer videos, and past question banks. All included in the Pro and Premium plans.",
+        faq_q10: "Can I switch plans later?",
+        faq_a10: "Absolutely. You can upgrade or downgrade at any time before the next billing cycle, and the difference will be reflected on your next invoice.",
+        cta_eyebrow: "Start Today",
+        cta_title: "Ready for a different kind of learning?",
+        cta_subtitle: "Book your free diagnostic session — 30 minutes is enough to feel the difference.",
+        cta_book_btn: "Book a Free Trial",
+        cta_wa_btn: "Message on WhatsApp",
+        contact_eyebrow: "Contact",
+        contact_title: "Book a free session or ask a question",
+        contact_subtitle: "I reply within 5 minutes during working hours, or first thing in the morning if you message at night.",
+        form_name: "Full name", form_name_ph: "e.g. Mohammed Al-Otaibi",
+        form_phone: "Mobile number", form_phone_ph: "05XXXXXXXX",
+        form_email: "Email address", form_email_ph: "name@example.com",
+        form_subject: "Subject", form_grade: "Grade level",
+        form_select: "— Select —",
+        form_math: "Mathematics", form_english: "English", form_both: "Both",
+        grade_primary: "Primary", grade_middle: "Middle School", grade_high: "High School",
+        grade_uni: "University", grade_ielts: "IELTS / TOEFL prep",
+        form_message: "Your message", form_message_ph: "Tell me about the student's current situation and goals...",
+        form_consent: "I agree to my data being used solely to respond to this request.",
+        form_submit: "Send Request",
+        err_required: "This field is required",
+        err_phone: "Enter a valid Saudi mobile number",
+        err_email: "Enter a valid email address",
+        info_email: "Email", info_location: "Location",
+        info_city: "Riyadh, Saudi Arabia",
+        info_hours: "Working hours",
+        info_hours_val: "Sat – Thu · 3 PM – 10 PM",
+        info_social: "Find me on",
+        toast_success: "Your request has been sent. I'll be in touch shortly.",
+        toast_newsletter: "You're subscribed. Welcome aboard.",
+        footer_about: "Private tutoring in Math and English for middle and high school students, plus IELTS and TOEFL candidates.",
+        footer_links: "Quick links",
+        footer_free: "Free trial session",
+        footer_newsletter: "Weekly teaching tips",
+        footer_newsletter_desc: "A short weekly email with one practical idea to improve a student's performance.",
+        footer_newsletter_ph: "your@email.com",
+        footer_newsletter_btn: "Subscribe",
+        footer_rights: "Khalid Al-Omari. All rights reserved.",
+        footer_terms: "Terms", footer_privacy: "Privacy"
+      }
+    };
+
+    /* ============================================
+       I18N
+       ============================================ */
+    const LANG_KEY = 'tutor-lang';
+    const THEME_KEY = 'tutor-theme';
+
+    function applyLang(lang) {
+      const dict = translations[lang];
+      const html = document.documentElement;
+      html.setAttribute('lang', lang);
+      html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        const attr = el.getAttribute('data-i18n-attr');
+        if (!dict[key]) return;
+        if (attr) el.setAttribute(attr, dict[key]);
+        else el.textContent = dict[key];
+      });
+
+      document.getElementById('langLabel').textContent = lang === 'ar' ? 'EN' : 'AR';
+      localStorage.setItem(LANG_KEY, lang);
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      const icon = document.getElementById('themeIcon');
+      if (theme === 'dark') {
+        icon.innerHTML = '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>';
+      } else {
+        icon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+      }
+      localStorage.setItem(THEME_KEY, theme);
+    }
+
+    /* ============================================
+       INIT
+       ============================================ */
+    document.addEventListener('DOMContentLoaded', () => {
+      const savedLang = localStorage.getItem(LANG_KEY) || 'ar';
+      const savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+      applyLang(savedLang);
+      applyTheme(savedTheme);
+
+      // Language toggle
+      document.getElementById('langBtn').addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('lang');
+        applyLang(current === 'ar' ? 'en' : 'ar');
+      });
+
+      // Theme toggle
+      document.getElementById('themeBtn').addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme');
+        applyTheme(current === 'dark' ? 'light' : 'dark');
+      });
+
+      // Footer year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Navbar scroll state + reading progress + back-to-top
+      const navbar = document.getElementById('navbar');
+      const progress = document.getElementById('readingProgress');
+      const toTop = document.getElementById('toTop');
+      const onScroll = () => {
+        const scrolled = window.scrollY;
+        navbar.classList.toggle('scrolled', scrolled > 8);
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? (scrolled / max) * 100 : 0;
+        progress.style.width = pct + '%';
+        toTop.classList.toggle('visible', scrolled > 600);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      // Mobile menu
+      const mobileMenu = document.getElementById('mobileMenu');
+      const backdrop = document.getElementById('menuBackdrop');
+      const openMenu = () => { mobileMenu.classList.add('open'); backdrop.classList.add('show'); };
+      const closeMenu = () => { mobileMenu.classList.remove('open'); backdrop.classList.remove('show'); };
+      document.getElementById('mobileToggle').addEventListener('click', openMenu);
+      document.getElementById('mobileClose').addEventListener('click', closeMenu);
+      backdrop.addEventListener('click', closeMenu);
+      mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+
+      // Smooth in-page nav
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', (e) => {
+          const target = a.getAttribute('href');
+          if (target.length > 1 && document.querySelector(target)) {
+            e.preventDefault();
+            const el = document.querySelector(target);
+            const offset = 76;
+            window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+          }
+        });
+      });
+
+      // Scroll reveal
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+      // Counter animation
+      const counterIO = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          const el = e.target;
+          const target = parseInt(el.getAttribute('data-count'), 10);
+          const suffix = el.getAttribute('data-suffix') || '';
+          const duration = 1600;
+          const start = performance.now();
+          const tick = (now) => {
+            const p = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const value = Math.floor(eased * target);
+            el.textContent = value.toLocaleString() + suffix;
+            if (p < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+          counterIO.unobserve(el);
+        });
+      }, { threshold: 0.5 });
+      document.querySelectorAll('[data-count]').forEach(el => counterIO.observe(el));
+
+      // Billing toggle
+      const billingButtons = document.querySelectorAll('.billing-toggle button');
+      billingButtons.forEach(b => {
+        b.addEventListener('click', () => {
+          billingButtons.forEach(x => x.classList.remove('active'));
+          b.classList.add('active');
+          const period = b.getAttribute('data-billing');
+          document.querySelectorAll('.amount').forEach(a => {
+            const price = a.getAttribute('data-price-' + period);
+            a.textContent = price;
+          });
+        });
+      });
+
+      // Video modal
+      const videoModal = document.getElementById('videoModal');
+      const videoFrame = document.getElementById('videoFrame');
+      const openVideo = () => {
+        videoFrame.src = 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1';
+        videoModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      };
+      const closeVideo = () => {
+        videoFrame.src = '';
+        videoModal.classList.remove('open');
+        document.body.style.overflow = '';
+      };
+      document.getElementById('videoBtn').addEventListener('click', openVideo);
+      document.getElementById('videoTestimonial').addEventListener('click', openVideo);
+      document.getElementById('modalClose').addEventListener('click', closeVideo);
+      videoModal.addEventListener('click', (e) => { if (e.target === videoModal) closeVideo(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && videoModal.classList.contains('open')) closeVideo(); });
+
+      // Toast
+      const toast = document.getElementById('toast');
+      const showToast = (msg, success = true) => {
+        document.getElementById('toastMsg').textContent = msg;
+        toast.classList.toggle('success', success);
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 3500);
+      };
+
+      // Contact form validation + submit
+      const form = document.getElementById('contactForm');
+      const validate = () => {
+        let ok = true;
+        form.querySelectorAll('.field').forEach(f => f.classList.remove('invalid'));
+        const name = form.name;
+        const phone = form.phone;
+        const email = form.email;
+        const subject = form.subject;
+        const grade = form.grade;
+        const consent = form.consent;
+        if (!name.value.trim()) { name.closest('.field').classList.add('invalid'); ok = false; }
+        const phonePattern = /^(05\d{8}|\+9665\d{8})$/;
+        if (!phonePattern.test(phone.value.trim())) { phone.closest('.field').classList.add('invalid'); ok = false; }
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email.value.trim())) { email.closest('.field').classList.add('invalid'); ok = false; }
+        if (!subject.value) { subject.closest('.field').classList.add('invalid'); ok = false; }
+        if (!grade.value) { grade.closest('.field').classList.add('invalid'); ok = false; }
+        if (!consent.checked) { ok = false; }
+        return ok;
+      };
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validate()) return;
+        const btn = document.getElementById('submitBtn');
+        const original = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<span class="spinner" style="width:18px;height:18px;border:2px solid rgba(255,255,255,0.3);border-top-color:#fff;border-radius:50%;animation:spin 0.8s linear infinite;"></span>';
+        setTimeout(() => {
+          const lang = document.documentElement.getAttribute('lang');
+          showToast(translations[lang].toast_success);
+          form.reset();
+          btn.disabled = false;
+          btn.innerHTML = original;
+        }, 1100);
+      });
+      form.querySelectorAll('input, select, textarea').forEach(el => {
+        el.addEventListener('input', () => {
+          const f = el.closest('.field');
+          if (f) f.classList.remove('invalid');
+        });
+      });
+
+      // Newsletter
+      document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const lang = document.documentElement.getAttribute('lang');
+        showToast(translations[lang].toast_newsletter);
+        e.target.reset();
+      });
+
+      // Inject spinner keyframes
+      const styleTag = document.createElement('style');
+      styleTag.textContent = '@keyframes spin { to { transform: rotate(360deg); } }';
+      document.head.appendChild(styleTag);
+    });
+  </script>
+</body>
+</html>
